@@ -1,0 +1,1 @@
+![Project Work Plan](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Spam-SMS-Detection/blob/master/work_plan.jpg)
