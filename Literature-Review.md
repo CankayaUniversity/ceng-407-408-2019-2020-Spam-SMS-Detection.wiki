@@ -45,16 +45,20 @@ We will begin with Support Vector Machine (SVM). SVM is known as a “linear cla
 Figure 2: A graphical representation of Support Vector Machine where the dashed lines represent the support vectors and the main diagonal represents the hyper plane. [6] 
 
 A few advantages of using the Support Vector Machine Algorithm are: 
+
 * The use of support vectors enables for a more efficient use of the memory. 
 * There are various kernel functions that can be used to form the hyperplace. This provides flexibility. [17] 
 * The major advantage is that SVM transforms the classification problem into a quadratic optimization problem. This way, the number of processes in the machine learning phase can be decremented. As a result, faster solutions can be produced in comparison to other techniques and algorithms. [18] 
+
 The next algorithm that we examined during our research was the Naïve Bayes algorithm. Naïve Bayes is a probabilistic classifier that works independent assumptions. It is based on the Bayes theorem and treats each word in a given SMS independently. The frequency of the words in the training set must be counted and these occurring words are treated independent from each other. Basically speaking, the algorithm depends on the presence or absence of words to mark a certain SMS as either spam or legitimate. Above, we mentioned the term feature extraction in which we are going to find features of the tokens that we acquire after the tokenization process. The Naïve Bayes algorithm assumes that all features are independent, just like the words themselves. Factors that make the Naive Bayes algorithm appealing are: 
+
 * The independence of words in a given textual data. 
 * Locations of words are not dependent on one another. 
 * The assumption of the independence of the features of data elements with respect to each other (this is what makes the algorithm “naive”. 
 * Works cooperatively with the Bag of Words method. 
 * Easy to train. 
 * Has a fast way of classifying data objects.[11] 
+
 Below, Figure 3 shows an implementation of the Naive Bayes algorithm: 
 
 ![](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Spam-SMS-Detection/blob/master/img/naive_bayes.jpg)
@@ -72,10 +76,12 @@ Figure 4: The word matrix formation phase of a CNN based sentence classification
 After this phase, the newly formed word matrices are used to identify the hidden features of the data set. Once the features are extracted, the Convolutional Neural Network algorithm will be able to classify the data objects into the previously defined classes. [12] 
 
 If we have to mention a few advantages of using the Convolutional Neural Network, we could say that: 
+
 * CNNs have the ability to capture and learn features at various levels, just like the human brain. 
 * In terms of memory and complexity, CNNs are more efficient when compared to NNs (Neural Networks), because they enable weight sharing. 
 * As mentioned above, CNNs are significantly successful feature extractors. Thus, they provide the benefit of not having to manually extract features from the data. Instead, 
 hidden features of the data set are automatically identified. [10] 
+
 One other algorithm that we encountered was the Logistic Regression algorithm. Logistic regression, like the Naive Bayes algorithm, is also a machine learning algorithm. It provides an analysis based on prediction and is used for classification purposes (in our case, text classification). Like Naive Bayes, Logistic Regression is also based on probabalitity, thus making it a probabilistic classifier.  
 
 Logistic Regression shows similarity to Linear Regression but utilizes a much more complex cost function, called the sigmoid function (also known as the logistic function). The cost function is necessary because it represents an objective of optimization. The minimization of the cost function enables for the formation of a model with minimum error. To minimize the cost value, Gradient Descent is used. Due to the hypothesis of Logistic Regression, the cost function is limited between 0 and 1. Just as in other machine learning algorithms, the sigmoid function in Logistic Regression maps a given prediction to a probability value between 0 and 1. Thus, we obtain a probabilistic classifier that takes inputs that are previously passed through a prediction function and returns probability score between 0 and 1 as an output. Below, Figure 5 shows a graphical representation of the sigmoid function used in the Logistic Regression algorithm. [15] 
@@ -85,10 +91,13 @@ Logistic Regression shows similarity to Linear Regression but utilizes a much mo
 Figure 5: A graphical representation of the sigmoid function. [15] 
 
 Before moving on, we would like to mention a few advantages of using the Logistic Regression algorithm. These are:  
+
 * It is robust in the sense that independent variables do not have to be normally distributed. 
 * It has the ability to handle nonlinear cases. 
 * It provides a maximum likelihood estimation by transforming dependent variables into logit variables (with respect to the independent variables). [16] 
+
 The final algorithm that we concentrated on was the Random Forest algorithm. Just like the name states, the algorithm produces a wide range of decision trees that form a “random forest”. Each decision tree in the forest gives a slightly different prediction than the other trees. By combining all of the predictions that have been acquired from the decision trees in the forest, the algorithm enables for a significant improvement in the final overall prediction. To put it more simply, the combination of many decision trees produces a better result than relying on just one tree. To mention some advantages of the Random Forest Algorithm, we can say: [19] 
+
 
 
 
