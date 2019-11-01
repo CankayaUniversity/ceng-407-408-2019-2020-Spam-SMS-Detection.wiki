@@ -1,4 +1,4 @@
-# Contents
+# Table of Contents
 
 * [Abstract](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Spam-SMS-Detection/wiki/Literature-Review#abstract)
 
