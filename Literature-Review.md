@@ -65,4 +65,18 @@ As a third algorithm, we came upon Convolutional Neural Network (CNN). CNN is kn
 
 The algorithm works in three phases, these being: word matrix formation, hidden feature identification and classification.  Below, we have shared Figure 4, which shows the Word matrix formation for the Convolutional Neural Network algorithm.  
 
+![](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Spam-SMS-Detection/blob/master/img/cnn.jpg)
+
+Figure 4: The word matrix formation phase of a CNN based sentence classification with semantic features using word clustering. [13] 
+
+After this phase, the newly formed word matrices are used to identify the hidden features of the data set. Once the features are extracted, the Convolutional Neural Network algorithm will be able to classify the data objects into the previously defined classes. [12] 
+
+If we have to mention a few advantages of using the Convolutional Neural Network, we could say that: 
+* CNNs have the ability to capture and learn features at various levels, just like the human brain. 
+* In terms of memory and complexity, CNNs are more efficient when compared to NNs (Neural Networks), because they enable weight sharing. 
+* As mentioned above, CNNs are significantly successful feature extractors. Thus, they provide the benefit of not having to manually extract features from the data. Instead, 
+hidden features of the data set are automatically identified. [10] 
+
+
+
 
