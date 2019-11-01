@@ -55,4 +55,14 @@ The next algorithm that we examined during our research was the Naïve Bayes alg
 * Works cooperatively with the Bag of Words method. 
 * Easy to train. 
 * Has a fast way of classifying data objects.[11] 
+Below, Figure 3 shows an implementation of the Naive Bayes algorithm: 
+
+![](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Spam-SMS-Detection/blob/master/img/naive_bayes.jpg)
+
+Figure 3: An implementation of the Naive Bayes algorithm in Python. [14] 
+
+As a third algorithm, we came upon Convolutional Neural Network (CNN). CNN is known as a deep learning classifier. We previously talked about the need for feature extraction when using machine learning algorithms. These algorithms depend on manual feature extraction, which so naturally depends on previous domain knowledge. Deep learning enables for a classifier that does not need manual feature extraction because it automatically identifies the hidden features from the data set. [7] 
+
+The algorithm works in three phases, these being: word matrix formation, hidden feature identification and classification.  Below, we have shared Figure 4, which shows the Word matrix formation for the Convolutional Neural Network algorithm.  
+
 
