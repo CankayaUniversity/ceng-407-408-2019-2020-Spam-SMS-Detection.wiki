@@ -98,6 +98,17 @@ Before moving on, we would like to mention a few advantages of using the Logisti
 
 The final algorithm that we concentrated on was the Random Forest algorithm. Just like the name states, the algorithm produces a wide range of decision trees that form a “random forest”. Each decision tree in the forest gives a slightly different prediction than the other trees. By combining all of the predictions that have been acquired from the decision trees in the forest, the algorithm enables for a significant improvement in the final overall prediction. To put it more simply, the combination of many decision trees produces a better result than relying on just one tree. To mention some advantages of the Random Forest Algorithm, we can say: [19] 
 
+* The Random Forest algorithm relieves us of the overfitting problem that is very common in decision trees. [20] 
+* It is robust to outliers and uses binning to handle them. 
+* When compared to regular decision trees, the Random Forest Algorithm is faster to train. Additionally, prediction speed is also faster than decision trees, given that we are able to save previously generated trees for later use in the future. [21] 
+
+A graphical representation for the Random Forest algorithm is given below in Figure 6:
+
+![](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Spam-SMS-Detection/blob/master/img/random_forest.jpg)
+
+Figure 6: The graphical representation of the application of the Random Forest algorithm for classification and regression purposes. [22] 
+
+In this section of our report, we aimed to give a thorough explanation of our research on the algorithms and methodologies used in the previous work done on spam SMS detection. After examining the various algorithms and techniques, we were able to gain an insight on how other researchers and project teams approached the topic of spam SMS detection and filtration. We concentrated on the working principles and implementations of these algorithms and methodologies and had a chance to compare and contrast between them. At the end of our research, we were able to come up with an idea as to how we are going to approach the topic and carry on with our project. We will talk about the results we acquired and the algorithm we decided on using, in the next (Results of our Research) section of our report. 
 
 
 
