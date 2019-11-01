@@ -6,7 +6,7 @@
 
 * [2. Related Work](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Spam-SMS-Detection/wiki/Literature-Review#2-related-work)
 
- * [2.a. A General Overview on the Necessity of Spam SMS Detection](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Spam-SMS-Detection/wiki/Literature-Review#2a-a-general-overview-on-the-necessity-of-spam-sms-detection)
+  * [2.a. A General Overview on the Necessity of Spam SMS Detection](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Spam-SMS-Detection/wiki/Literature-Review#2a-a-general-overview-on-the-necessity-of-spam-sms-detection)
 
 # Abstract
 
