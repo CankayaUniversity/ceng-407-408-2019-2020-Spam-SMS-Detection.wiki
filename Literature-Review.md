@@ -110,5 +110,15 @@ Figure 6: The graphical representation of the application of the Random Forest a
 
 In this section of our report, we aimed to give a thorough explanation of our research on the algorithms and methodologies used in the previous work done on spam SMS detection. After examining the various algorithms and techniques, we were able to gain an insight on how other researchers and project teams approached the topic of spam SMS detection and filtration. We concentrated on the working principles and implementations of these algorithms and methodologies and had a chance to compare and contrast between them. At the end of our research, we were able to come up with an idea as to how we are going to approach the topic and carry on with our project. We will talk about the results we acquired and the algorithm we decided on using, in the next (Results of our Research) section of our report. 
 
+## 2.c. Language and Dataset
+
+Our spam SMS detection mobile application will be developed for the English language. There are two reasons behind our choice of English. These are:
+
+* We would like to appeal to the widest range of users possible. Given that English is the lingua franca of our modern day, basing our application on the English language will allow us to gain the maximum number of users.
+* Datasets that contain ham-spam (a “ham” SMS refers to any SMS that is legitimate) SMSs are most commonly encountered for the English language. Altough datasets for other languages are also present, they are not as detailed as those in English. Once again, this encourages us to develop our application for the English language. 
+
+As our dataset, we will be using the SMS Spam Collection Dataset from the UCI Machine Learning Repository. [26]
+
+
 
 
