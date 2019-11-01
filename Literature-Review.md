@@ -153,3 +153,38 @@ In this report, we attempted to define the concept of spam SMS detection, as wel
 
 To conclude, we would like to restate the importance of spam SMS detection for the telecommunication world in the modern day. With the extensive use of text messaging, mobile phone users are constantly face to face with the threats imposed onto them by spammers, who are on the quest to confiscate their personal/confidential information. In addition to them imposing threats, spam SMSs are simply a waste of time and result in SMS inboxes that are irrelevant with respect to the interests of mobile phone users. With these said, we would like to sum up our report by emphasizing on our goal, which is: to develop a spam SMS detection mobile application for the iOS and Android mobile operating systems, that will provide the users a much more convenient text messaging service that is user-friendly, safe, tidy and relative to their needs and interests.  
 
+# 4. References 
+
+**[1]** Nagwani, N. K., & Sharaff, A. (2017). SMS spam filtering and thread identification using bi-level text classification and clustering techniques. Journal of Information Science, 43(1), 75–87. 
+**[2]** D. Delvia Arifin, Shaufiah and M. A. Bijaksana, "Enhancing spam detection on mobile phone Short Message Service (SMS) performance using FP-growth and Naive Bayes Classifier," 2016 IEEE Asia Pacific Conference on Wireless and Mobile (APWiMob), Bandung, 2016, pp. 80-84. 
+[3]	Bakliwal, Aditya & Agarwal, Shubhangi & Mehndiratta, Pulkit. (2018). A Comparative Study of Spam SMS Detection Using Machine Learning Classifiers. 1-7. 
+[4]	M. Jameel, Noor. (2018). SMS spam detection using association rule mining based on sms structural features. Journal of Theoretical and Applied Information Technology. 96.  
+[5]	Kaya, Yilmaz. (2018). Spam SMS’lerin filtrelenmesinde yeni bir yaklaşım: Motif örüntüler. 
+Gazi Üniversitesi Fen Bilimleri Dergisi Part C: Tasarım ve Teknoloji. 6. 436-450. 
+[6]	Bäckman, D. (2019). EVALUATION OF MACHINE LEARNING ALGORITHMS FOR SMS SPAM FILTERING (Dissertation). 
+[7]	Pradeep Kumar Roy, Jyoti Prakash Singh, Snehasish Banerjee. (2019). Deep learning to filter SMS Spam. Future Generation Computer Systems. Volume 102. Pages 524-533. 
+[8]	Akshay Divakar, Sitaraa Krishnakumar. (2019). SMS Spam Detection using Tokenization and Feature Engineering. International Journal of Recent Technology and Engineering (IJRTE). 
+Volume-8 Issue-3. Pages 6805-6807. 
+[9]	Tokenize Words and Sentences with NLTK. [Online].                                           
+Available: https://www.guru99.com/tokenize-words-sentences-nltk.html. 
+[10]	Sable, M.S., & Kalavadekar, P.N. (2016). SMS Classification Based on Naïve Bayes Classifier and Semi-supervised Learning. 
+[11]	Ham or Spam? SMS Text Classification with Machine Learning. [Online].        
+Available: https://towardsdatascience.com/sms-text-classification-a51defc2361c. 
+[12]	Popovac, Milivoje & Karanovic, Mirjana & Sladojevic, Srdjan & Arsenovic, Marko & Anderla, Andras. (2018). Convolutional Neural Network Based SMS Spam Detection. 1-4. [13] Kim, Hwa-Yeon & Lee, Jinsu & Yeo, Na & Astrid, Marcella & Lee, Seung-Ik & Kim, Young-Kil. (2018). CNN based Sentence Classification with Semantic Features using Word Clustering. 484-488. 
+[14]	Implementing a Multinomial Naive Bayes Classifier from Scratch with Python. [Online]. Available: https://medium.com/@johnm.kovachi/implementing-a-multinomial-naive-bayesclassifier-from-scratch-with-python-e70de6a3b92e. 
+[15]	Introduction to Logistic Regression. [Online].                                                      
+Available: https://towardsdatascience.com/introduction-to-logistic-regression-66248243c148. 
+[16]	Logistic regression – introduction and advantages. [Online].                               Available: https://www.oreilly.com/library/view/statistics-formachine/9781788295758/a56cd46a-b5db-44a8-962e-c0528f07bb9b.xhtml. 
+[17]	Makine Öğrenimi Bölüm-4 (Destek Vektör Makineleri). [Online].                      Available: https://medium.com/@k.ulgen90/makine-%C3%B6%C4%9Frenimib%C3%B6l%C3%BCm-4-destek-vekt%C3%B6r-makineleri-2f8010824054.     
+[18]	Abdalla, Sevgi & Erdoğmuş, Şenol. (2014). Destek Vektör Makineleriyle Sınıflandırma Problemlerinin Çözümü için Çekirdek Fonksiyonu Seçimi. Eskişehir Osmangazi Üniversitesi İktisadi İdari Bilimler Fakültesi Dergisi. 9. 175-198. 
+[19]	Jain, Gauri. (2017). Spam Detection on Social Media Text. INTERNATIONAL JOURNAL OF COMPUTER SCIENCES AND ENGINEERING. 5. 
+[20]	P. Sethi, V. Bhandari and B. Kohli, "SMS spam detection and comparison of various machine learning algorithms," 2017 International Conference on Computing and Communication Technologies for Smart Nation (IC3TSN), Gurgaon, 2017, pp. 28-31. 
+[21]	Why Random Forest is My Favorite Machine Learning Model. [Online].           Available: https://towardsdatascience.com/why-random-forest-is-my-favorite-machinelearning-model-b97651fa3706. 
+[22]	Verikas, Antanas & Vaiciukynas, Evaldas & Gelzinis, Adas & Parker, James & Olsson, 
+M. Charlotte. (2016). Electromyographic Patterns during Golf Swing: Activation Sequence Profiling and Prediction of Shot Effectiveness. Sensors. 16. 592. 
+[23]	Nazirova, S. (2011). Survey on Spam Filtering Techniques. Communications and Network, 3, 153-160. 
+[24]	A Gentle Introduction to the Bag-of-Words Model. [Online].                              
+Available: https://machinelearningmastery.com/gentle-introduction-bag-words-model/. 
+[25]	P. Sethi, V. Bhandari and B. Kohli, "SMS spam detection and comparison of various machine learning algorithms," 2017 International Conference on Computing and Communication Technologies for Smart Nation (IC3TSN), Gurgaon, 2017, pp. 28-31. 
+[26]	SMS Spam Collection Data Set. [Online].                                                                 Available: https://archive.ics.uci.edu/ml/datasets/sms+spam+collection.
+
