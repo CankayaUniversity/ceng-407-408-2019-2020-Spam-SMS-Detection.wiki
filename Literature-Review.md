@@ -35,3 +35,5 @@ On the other hand, we can define feature extraction as representing documents as
 In cooperation with the Bag of Words method, we will need to perform tokenization. Tokenization can be defined as: Dividing a given textual data into meaningful pieces called “tokens” in order for them to be processed via machine learning algorithms and techniques. Tokens are grouped into types according to their sequence of characters. [8] Below, Figure 1 shows an example for tokenization in Python. As mentioned above, textual data needs to be preprocessed before being used as input for machine learning algorithms and techniques. After preprocessing, this data needs to be tokenized and converted into numerical vectors of equal sizes. Thus, we too will apply these techniques to our data before utilizing the algorithms and methodologies that we will describe below. 
 
 ![](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Spam-SMS-Detection/blob/master/img/tokenization.jpg)
+
+Figure 1: An example of tokenization in Python. [9] 
