@@ -43,3 +43,8 @@ We will begin with Support Vector Machine (SVM). SVM is known as a “linear cla
 ![](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Spam-SMS-Detection/blob/master/img/svm.jpg)
 
 Figure 2: A graphical representation of Support Vector Machine where the dashed lines represent the support vectors and the main diagonal represents the hyper plane. [6] 
+
+A few advantages of using the Support Vector Machine Algorithm are: 
+* The use of support vectors enables for a more efficient use of the memory. 
+* There are various kernel functions that can be used to form the hyperplace. This provides flexibility. [17] 
+* The major advantage is that SVM transforms the classification problem into a quadratic optimization problem. This way, the number of processes in the machine learning phase can be decremented. As a result, faster solutions can be produced in comparison to other techniques and algorithms. [18] 
