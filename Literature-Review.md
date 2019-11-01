@@ -145,5 +145,11 @@ With these said, we have formed a data classification model for our spam SMS det
 
 ![](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Spam-SMS-Detection/blob/master/img/text_classification_model.jpg)
 
+Figure 9: A graphical representation of our text classification model.
 
+# 3. Conclusion
+
+In this report, we attempted to define the concept of spam SMS detection, as well as explain the necessity towards such a topic. After conducting our research on the previous work based on spam SMS detection, we were able to gather significant information regarding the algorithms and methodologies that other researchers and project teams put to use in their different approaches to the subject. This information that we gathered enabled us to compare and contrast between various techniques and create our own approach to the work area of spam SMS detection. We included all of our thought steps in this report and formed the basis for our spam SMS detection mobile application. 
+
+To conclude, we would like to restate the importance of spam SMS detection for the telecommunication world in the modern day. With the extensive use of text messaging, mobile phone users are constantly face to face with the threats imposed onto them by spammers, who are on the quest to confiscate their personal/confidential information. In addition to them imposing threats, spam SMSs are simply a waste of time and result in SMS inboxes that are irrelevant with respect to the interests of mobile phone users. With these said, we would like to sum up our report by emphasizing on our goal, which is: to develop a spam SMS detection mobile application for the iOS and Android mobile operating systems, that will provide the users a much more convenient text messaging service that is user-friendly, safe, tidy and relative to their needs and interests.  
 
