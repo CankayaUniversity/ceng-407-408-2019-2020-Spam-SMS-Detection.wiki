@@ -119,6 +119,23 @@ Our spam SMS detection mobile application will be developed for the English lang
 
 As our dataset, we will be using the SMS Spam Collection Dataset from the UCI Machine Learning Repository. [26]
 
+## 2.d. Results of our Research 
+
+With our research coming to an end, we were finally able to decide on which machine learning algorithm suited the work area of spam SMS detection the best. While making our decision, we also gave a great deal of importance to the compatibility of the algorithm of our choice, with the feature extraction model (Bag of Words Model) that we have already decided on utilizing. With that said, we concluded that we will carry on with our project with the Naïve Bayes classifier. Below is a figure that shows a comparison between the accuracies of Naïve 
+Bayes, Random Forest and Logistic Regression in means of SMS spam detection and filtration (all of which, we included in our report):  
+
+![](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Spam-SMS-Detection/blob/master/img/comparison.jpg)
+
+Figure 7: A comparison of the accuracies of Naive Bayes, Random Forest and Logistic Regression algorithms in terms of SMS spam detection. [25] 
+
+As can be seen in Figure 7, the accuracies of the three algorithms are analyzed in two cases: one in which only the information gain matrices are considered, and the other in which both the information gain matrices and the message lengths are taken into account. In both cases, the accuracy of the Naïve Bayes algorithm surpasses the accuracies of the Random Forest and the Logistic Regression algorithms. 
+
+Aside from the accuracy advantage of the Naïve Bayes algorithm (which is, of course, a significant determinant), the cooperation of the Naïve Bayes algorithm with the Bag of Words feature extraction model also acts as a deciding factor behind our choice of this particular algorithm. The figure below shows the cooperation of the Naïve Bayes algorithm with the Bag of Words, Bigram and Word2Vec feature extraction models.  
+
+![](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Spam-SMS-Detection/blob/master/img/comparison2.jpg)
+
+Figure 8: A comparison of the cooperation of the Naive Bayes algorithm with the Bag of Words, 
+Bigram and Word2Vec models in terms of accuracy and F1-score. [6] 
 
 
 
