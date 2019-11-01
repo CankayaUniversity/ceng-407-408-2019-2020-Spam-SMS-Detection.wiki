@@ -76,7 +76,19 @@ If we have to mention a few advantages of using the Convolutional Neural Network
 * In terms of memory and complexity, CNNs are more efficient when compared to NNs (Neural Networks), because they enable weight sharing. 
 * As mentioned above, CNNs are significantly successful feature extractors. Thus, they provide the benefit of not having to manually extract features from the data. Instead, 
 hidden features of the data set are automatically identified. [10] 
+One other algorithm that we encountered was the Logistic Regression algorithm. Logistic regression, like the Naive Bayes algorithm, is also a machine learning algorithm. It provides an analysis based on prediction and is used for classification purposes (in our case, text classification). Like Naive Bayes, Logistic Regression is also based on probabalitity, thus making it a probabilistic classifier.  
 
+Logistic Regression shows similarity to Linear Regression but utilizes a much more complex cost function, called the sigmoid function (also known as the logistic function). The cost function is necessary because it represents an objective of optimization. The minimization of the cost function enables for the formation of a model with minimum error. To minimize the cost value, Gradient Descent is used. Due to the hypothesis of Logistic Regression, the cost function is limited between 0 and 1. Just as in other machine learning algorithms, the sigmoid function in Logistic Regression maps a given prediction to a probability value between 0 and 1. Thus, we obtain a probabilistic classifier that takes inputs that are previously passed through a prediction function and returns probability score between 0 and 1 as an output. Below, Figure 5 shows a graphical representation of the sigmoid function used in the Logistic Regression algorithm. [15] 
+
+![](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Spam-SMS-Detection/blob/master/img/sigmoid.jpg)
+
+Figure 5: A graphical representation of the sigmoid function. [15] 
+
+Before moving on, we would like to mention a few advantages of using the Logistic Regression algorithm. These are:  
+* It is robust in the sense that independent variables do not have to be normally distributed. 
+* It has the ability to handle nonlinear cases. 
+* It provides a maximum likelihood estimation by transforming dependent variables into logit variables (with respect to the independent variables). [16] 
+The final algorithm that we concentrated on was the Random Forest algorithm. Just like the name states, the algorithm produces a wide range of decision trees that form a “random forest”. Each decision tree in the forest gives a slightly different prediction than the other trees. By combining all of the predictions that have been acquired from the decision trees in the forest, the algorithm enables for a significant improvement in the final overall prediction. To put it more simply, the combination of many decision trees produces a better result than relying on just one tree. To mention some advantages of the Random Forest Algorithm, we can say: [19] 
 
 
 
