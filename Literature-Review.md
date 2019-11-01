@@ -156,7 +156,9 @@ To conclude, we would like to restate the importance of spam SMS detection for t
 # 4. References 
 
 **[1]** Nagwani, N. K., & Sharaff, A. (2017). SMS spam filtering and thread identification using bi-level text classification and clustering techniques. Journal of Information Science, 43(1), 75–87. 
+
 **[2]** D. Delvia Arifin, Shaufiah and M. A. Bijaksana, "Enhancing spam detection on mobile phone Short Message Service (SMS) performance using FP-growth and Naive Bayes Classifier," 2016 IEEE Asia Pacific Conference on Wireless and Mobile (APWiMob), Bandung, 2016, pp. 80-84. 
+
 [3]	Bakliwal, Aditya & Agarwal, Shubhangi & Mehndiratta, Pulkit. (2018). A Comparative Study of Spam SMS Detection Using Machine Learning Classifiers. 1-7. 
 [4]	M. Jameel, Noor. (2018). SMS spam detection using association rule mining based on sms structural features. Journal of Theoretical and Applied Information Technology. 96.  
 [5]	Kaya, Yilmaz. (2018). Spam SMS’lerin filtrelenmesinde yeni bir yaklaşım: Motif örüntüler. 
