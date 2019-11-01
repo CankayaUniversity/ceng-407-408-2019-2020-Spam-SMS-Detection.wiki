@@ -8,6 +8,16 @@
 
   * [2.a. A General Overview on the Necessity of Spam SMS Detection](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Spam-SMS-Detection/wiki/Literature-Review#2a-a-general-overview-on-the-necessity-of-spam-sms-detection)
 
+  * [2.b. Algorithms and Methodologies used in Previous Work](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Spam-SMS-Detection/wiki/Literature-Review#2b-algorithms-and-methodologies-used-in-previous-work)
+
+  * [2.c. Language and Dataset](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Spam-SMS-Detection/wiki/Literature-Review#2c-language-and-dataset)
+
+  * [2.d. Results of our Research](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Spam-SMS-Detection/wiki/Literature-Review#2d-results-of-our-research)
+
+* [3. Conclusion](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Spam-SMS-Detection/wiki/Literature-Review#3-conclusion)
+
+* [4. References](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Spam-SMS-Detection/wiki/Literature-Review#4-references)
+
 # Abstract
 
 Short Message Service (SMS) is one of the basic, yet most significant means of communication in the modern world. Similar to all means of communication, the world of SMS communication is also prone to controversy. This brings us to the topic of spam SMS detection. Although the use of real-time messaging applications has a tendency to surpass the preference of SMS usage nowadays, communication via SMS is still widely used throughout the world. Thus, a necessity of sorting out and filtering different varieties of SMSs is born. In this report, we will address SMSs as either spam or legitimate. Although many definitions are possible, we can simply refer to a spam SMS as an SMS that contains unnecessary/unwanted content or puts the user at risk. The risks include loss of data, invasion of privacy and the unauthorized access of personal or confidential information. To choose between a legit SMS and an SMS as described above, spam SMS detection has proven to be vital. As a result of our research, we came to a realization that there does not exist such a mobile application which is capable of detecting whether a certain SMS is spam or not. There does exit previous work on how to detect and handle spam SMS. However, we intend to improve and contribute to this previous work by putting forth a mobile application which will assist mobile users in sorting out and filtering their SMS inboxes. Within our report, we will explain the necessary methods and algorithms for the creation of our spam SMS detection mobile application.
