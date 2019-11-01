@@ -38,7 +38,6 @@ In cooperation with the Bag of Words method, we will need to perform tokenizatio
 
 Figure 1: An example of tokenization in Python. [9]
 
-
 We will begin with Support Vector Machine (SVM). SVM is known as a “linear classifier” in which a training set is gathered from the data set. SVM attempts to find a hyper plane that acts as a classifying boundary that separates the training set into two different classes. The data points (in both classes) which are located as close as possible to the hyper plane are known as “support vectors”. With SVM, comes a term known as a “margin”. The margin is the distance between the support vectors. The preferred hyper plane is one that produces the greatest margin. [6] A graphical representation for Support Vector Machine (SVM): 
 
 ![](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Spam-SMS-Detection/blob/master/img/svm.jpg)
@@ -49,3 +48,11 @@ A few advantages of using the Support Vector Machine Algorithm are:
 * The use of support vectors enables for a more efficient use of the memory. 
 * There are various kernel functions that can be used to form the hyperplace. This provides flexibility. [17] 
 * The major advantage is that SVM transforms the classification problem into a quadratic optimization problem. This way, the number of processes in the machine learning phase can be decremented. As a result, faster solutions can be produced in comparison to other techniques and algorithms. [18] 
+The next algorithm that we examined during our research was the Naïve Bayes algorithm. Naïve Bayes is a probabilistic classifier that works independent assumptions. It is based on the Bayes theorem and treats each word in a given SMS independently. The frequency of the words in the training set must be counted and these occurring words are treated independent from each other. Basically speaking, the algorithm depends on the presence or absence of words to mark a certain SMS as either spam or legitimate. Above, we mentioned the term feature extraction in which we are going to find features of the tokens that we acquire after the tokenization process. The Naïve Bayes algorithm assumes that all features are independent, just like the words themselves. Factors that make the Naive Bayes algorithm appealing are: 
+* The independence of words in a given textual data. 
+* Locations of words are not dependent on one another. 
+* The assumption of the independence of the features of data elements with respect to each other (this is what makes the algorithm “naive”. 
+* Works cooperatively with the Bag of Words method. 
+* Easy to train. 
+* Has a fast way of classifying data objects.[11] 
+
