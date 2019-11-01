@@ -36,4 +36,10 @@ In cooperation with the Bag of Words method, we will need to perform tokenizatio
 
 ![](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Spam-SMS-Detection/blob/master/img/tokenization.jpg)
 
-Figure 1: An example of tokenization in Python. [9] 
+Figure 1: An example of tokenization in Python. [9]
+
+We will begin with Support Vector Machine (SVM). SVM is known as a “linear classifier” in which a training set is gathered from the data set. SVM attempts to find a hyper plane that acts as a classifying boundary that separates the training set into two different classes. The data points (in both classes) which are located as close as possible to the hyper plane are known as “support vectors”. With SVM, comes a term known as a “margin”. The margin is the distance between the support vectors. The preferred hyper plane is one that produces the greatest margin. [6] A graphical representation for Support Vector Machine (SVM): 
+
+![](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Spam-SMS-Detection/blob/master/img/svm.jpg)
+
+Figure 2: A graphical representation of Support Vector Machine where the dashed lines represent the support vectors and the main diagonal represents the hyper plane. [6] 
