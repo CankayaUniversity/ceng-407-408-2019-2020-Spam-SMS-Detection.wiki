@@ -137,5 +137,13 @@ Aside from the accuracy advantage of the Naïve Bayes algorithm (which is, of co
 Figure 8: A comparison of the cooperation of the Naive Bayes algorithm with the Bag of Words, 
 Bigram and Word2Vec models in terms of accuracy and F1-score. [6] 
 
+Bigram and Word2Vec are two other feature extraction models. However, they are shown here merely for comparison purposes. As can be seen in Figure 8, the Naïve Bayes algorithm’s cooperation with the Bag of Words feature extraction model is better in means of accuracy and F1-score in comparison to the Bigram and Word2Vec models. 
+
+In addition to its compatibility to the Bag of Words method and the fact that it surpasses the other machine learning algorithms in terms of accuracy, the Naïve Bayes algorithm provides various other advantages that we have covered in the previous sections of our report.  
+
+With these said, we have formed a data classification model for our spam SMS detection mobile application, which we will go through step by step. Our model includes text preprocessing, text tokenization, feature extraction/vectorization and training/testing the Naive Bayes machine learning classifier. We will take a proportion of 70:30 for the training:testing phase. To better represent our classification model, we have created a graphical representation of it. This graphical representation is given below:
+
+![](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Spam-SMS-Detection/blob/master/img/text_classification_model.jpg)
+
 
 
