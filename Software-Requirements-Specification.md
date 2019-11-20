@@ -86,5 +86,19 @@ For the use of our product, a mobile phone that is capable of running the up to 
 * SMPP Protocol (Short Message Peer-to-Peer)
 * IP protocol (for the communication between the mobile application and the database)
 
+### 3.1.4. Communication Interfaces
+
+Registered users are required to be receiving services from any mobile network operator in order to be able to use our product.
+
+## 3.2. Functional Requirements
+
+### 3.2.1. Profile Management Use Case
+
+Use Case:
+
+* Login
+* Register
+
+Diagram:
 
 
