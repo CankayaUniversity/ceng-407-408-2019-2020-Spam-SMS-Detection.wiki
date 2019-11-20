@@ -54,7 +54,19 @@ The name of our project is Spam SMS Detection Mobile Application. The end produc
 
 We will follow a development methodology in which we will start by performing text preprocessing on the raw textual data. We plan on proceeding with tokenization and feature extraction (via the Bag of Words Model). After the text preprocessing, tokenization and feature extraction phases are complete, we will be ready to train our data set with the Naïve Bayes machine learning classifier. The React Native tool will enable us to carry our system to the mobile platform.
 
+## 2.2. User Characteristics
 
+### 2.2.1. User
+
+The owner of a mobile phone, who is yet to log in to the application (regardless of whether they are registered to the application or not) is a user.
+
+### 2.2.2. Registered User
+
+The owner of a mobile phone, who is registered and logged in to the application is a registered user. In order to benefit from the services of the application, one must be registered and logged in.
+
+### 2.2.3. Admin
+
+The admin is the character with the highest privileges in the application. He/she also owns a mobile phone and is also a registered user. He/she will supervise the behavior of all registered users and basically the application as a whole. Additionally, the admin will have the privilege of being able to ban registered users who oppose a threat to either other registered users or the application itself.
 
 
 
