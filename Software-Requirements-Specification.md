@@ -217,5 +217,22 @@ Figure 4 shows the personal information update operations that the admin and reg
 
 **2.** Similar to the admin, registered users are also able to update their personal information via the use cases mentioned in step 1.
 
+## 3.3. Non-functional Requirements
+
+* A white list that will keep track of words such that, if that word(s) are encountered inside the SMS, the SMS is certainlynot spam.
+* Since SMS departure/arrivals occur rapidly, the detection and filtration tasks should be performed rapidly as well.
+
+## 3.4. Performance Requirements
+
+For optimal performance, mobile phones that are capable of running the up to date versions of the iOS and Android operating systems are recommended. In addition, access to the internet is required.
+
+Also in this section, we would like to mention our success criteria for our spam SMS detection mobile application. We aim to reach a spam detection accuracy of 85%, given that this is an academic project.
+
+## 3.5. Software System Attributes
+
+### 3.5.1. Portability
+
+This product will be designed for mobile phones. Thus, the only portability that is of our interest is the portability of our product between mobile phones. Our spam SMS detection mobile application will be portable between all mobile phones that are running on either iOS or Android.
+
 
 
