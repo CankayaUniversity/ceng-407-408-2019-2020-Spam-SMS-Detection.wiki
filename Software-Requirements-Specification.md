@@ -22,16 +22,24 @@ As we’ve stated previously, the spam SMS detection procedure will be carried o
 
 ## 1.3. Glossary
 
-
 Stakeholders: People contributing to the project.
+
 Python: The programming language for the implementation of the machine learning classifier.
+
 React Native: A tool for mobile development.
+
 MySQL Database: A database that will contain registered users and textual data.
+
 Naïve Bayes: The machine learning classifier of our choice for the text classification process.
+
 Bag of Words: The feature extraction model that will be used in the project.
+
 Admin: The person who supervises the application.
+
 User: Any user that hasn’t been registered to the application.
+
 Registered User: Any user that has been registered to the application.
+
 	
 
 
