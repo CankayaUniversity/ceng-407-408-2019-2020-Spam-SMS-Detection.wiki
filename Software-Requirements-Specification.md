@@ -234,5 +234,33 @@ Also in this section, we would like to mention our success criteria for our spam
 
 This product will be designed for mobile phones. Thus, the only portability that is of our interest is the portability of our product between mobile phones. Our spam SMS detection mobile application will be portable between all mobile phones that are running on either iOS or Android.
 
+### 3.5.2. Usability
 
+* Once inside the application, a user-friendly home page will be shown to the users, where they will be given a choice as to whether they would like to sign up or log in.
+* Upon login, the registered user will be shown a menu in which he/she can perform the operations that the application has to offer. (see section 3.2.2 of this report)
+* A user interface will be provided to the registered user, where he/she will be able to navigate between the services provided by the application in a clear and understandable way (menus, buttons, colors, etc… will be utilized with the utmost care.
+* Once logged in, the registered user will not have to log in every time he/she runs the application (even if he/she has killed the application in the background). This will go on until the registered user chooses to log out of the application.
 
+### 3.5.3. Adaptability
+
+This product will not necessitate any adaptability requirements.
+
+### 3.5.4. Availability
+
+We will be aiming to see our application on the App Store (for iOS) and the Google Play Store (for Android). Again, access to the internet is an obligation.
+
+### 3.5.5. Scalability
+
+We are aware of the increasing work load that may arise for our application, given that the demand for it increases. In such a case, we have some solutions that we can propose:
+
+* Utilizing a bigger server (scaling up) or increasing the number of servers (scaling out)
+* Increasing CPU power
+* Adding more memory, thus storage to the present one
+
+On the long run, scaling up has a risk of creating bottlenecks between CPU and memory and may not be as preferable as scaling out when the cost-to-benefit ratio is taken into consideration.
+
+## 3.6. Safety Requirements
+
+As a project team, the safety and privacy of our registered users is of utmost significance to us. Therefore, the SMSs of all registered users, along with the content of these SMSs, will not be visible to any other registered user or even the admin himself/herself. For the most safe and private experience with our application, we will be strictly advising registered users on keeping their passwords to themselves and confidential.
+
+# 4. References
