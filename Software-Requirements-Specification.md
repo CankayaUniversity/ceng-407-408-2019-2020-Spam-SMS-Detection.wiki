@@ -94,15 +94,29 @@ Registered users are required to be receiving services from any mobile network o
 
 ### 3.2.1. Profile Management Use Case
 
-Use Case:
+**Use Case:**
 
 * Login
 * Register
 
-Diagram:
+**Diagram:**
 
 ![](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Spam-SMS-Detection/blob/master/img/profile_management.jpg)
 
 Figure 1: Profile Management Use Case
+
+**Brief Description:**
+
+Figure 1 shows the main functions performed by the admin, user and the registered user. The admin and users, all need to be registered to the application. Once registered the admin and the registered users will need to log in to the application. The “include” arrow states that one must be registered to the application in order to log in.
+
+**Initial Step by Step Description:**
+
+**1.** Initially, the admin must be registered to the application.
+
+**2.** From then on, “users” who get registered to the application will become “registered users”.
+
+**3.** The admin will need to log in to the application in order to be able to supervise the registered users, use his/her privileges and benefit from the services of the application.
+
+**4.** The registered users will need to log in to the application in order to benefit from the services of the application.
 
 
