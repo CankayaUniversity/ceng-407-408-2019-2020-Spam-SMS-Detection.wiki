@@ -68,7 +68,23 @@ The owner of a mobile phone, who is registered and logged in to the application 
 
 The admin is the character with the highest privileges in the application. He/she also owns a mobile phone and is also a registered user. He/she will supervise the behavior of all registered users and basically the application as a whole. Additionally, the admin will have the privilege of being able to ban registered users who oppose a threat to either other registered users or the application itself.
 
+# 3. Software Requirements Specification
 
+## 3.1. External Interface Requirements
+
+### 3.1.1. User Interfaces
+
+User interfaces will be provided for the iOS and Android mobile operating systems.
+
+### 3.1.2. Hardware Interfaces
+
+For the use of our product, a mobile phone that is capable of running the up to date versions of the iOS and Android mobile operating systems is necessary.
+
+### 3.1.3. Software Interfaces
+
+* iOS or Android operating system
+* SMPP Protocol (Short Message Peer-to-Peer)
+* IP protocol (for the communication between the mobile application and the database)
 
 
 
