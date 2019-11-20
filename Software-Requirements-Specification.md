@@ -20,6 +20,30 @@ In addition to the threats imposed by SMS spammers, spam SMS is simply something
 
 As we’ve stated previously, the spam SMS detection procedure will be carried out with the aid of machine learning. During the course of our research, we looked through many machine learning classifiers that were of potential use for text classification. As a result of our research, we came to the conclusion that we will be using the Naïve Bayes classifier. The Naive Bayes classifier in this project will be implemented in the Python programming language. Text preprocessing, tokenization and feature extraction (with the Bag of Words Model) will also be performed. All of the above tasks will be performed inside the server. Thus, the spam detection service will be provided to the clients(mobile phones) by the server(computer). For the adaption of our development to the mobile environment, we plan on using the React Native tool along with JavaScript.There will be three actors in our project: admin, user and registered user. The admin will have the abilities to list all users, ban/reactivate users of his/her choice from the application and list all of the users that he/she has blocked. For our product, we are giving a great deal of importance to user privacy. Thus, the admin too, will not have access to the SMS inbox of any user. People who are not registered to the application will be know as “users”. Users will be able register to the application via the sign-up function. The final actor in the project is the registered user. Registered users will be able to see all SMSs in their inbox, see spam SMSs in a secondary “spam inbox”, delete any SMS from any inbox, block/unblock senders that they do not want to receive text messages from, see a list of senders that they have blocked, search for SMSs from a specific sender and search for any keyword that might have occurred in any SMS that has been sent by any sender (whether the sender has been blocked or not).
 
+## 1.3. Glossary
+
+
+Stakeholders	People contributing to the project.
+	
+Python	The programming language for the implementation of the
+	machine learning classifier.
+	
+React Native	A tool for mobile development.
+	
+MySQL Database	A database that will contain registered users and textual data.
+	
+Naïve Bayes	The machine learning classifier of our choice for the text
+	classification process.
+	
+Bag of Words	The feature extraction model that will be used in the project.
+	
+Admin	The person who supervises the application.
+	
+User	Any user that hasn’t been registered to the application.
+	
+Registered User	Any user that has been registered to the application.
+	
+
 
 
 
