@@ -264,3 +264,35 @@ On the long run, scaling up has a risk of creating bottlenecks between CPU and m
 As a project team, the safety and privacy of our registered users is of utmost significance to us. Therefore, the SMSs of all registered users, along with the content of these SMSs, will not be visible to any other registered user or even the admin himself/herself. For the most safe and private experience with our application, we will be strictly advising registered users on keeping their passwords to themselves and confidential.
 
 # 4. References
+
+**[1]** Nagwani, N. K., & Sharaff, A. (2017). SMS spam filtering and thread identification using bi-level text classification and clustering techniques. Journal of Information Science,43(1),75–87.
+
+**[2]** D. Delvia Arifin, Shaufiah and M. A. Bijaksana, "Enhancing spam detection on mobile phone Short Message Service (SMS) performance using FP-growth and Naive Bayes Classifier," 2016 IEEE Asia Pacific Conference on Wireless and Mobile (APWiMob), Bandung, 2016, pp. 80-84.
+
+**[3]** Bakliwal, Aditya & Agarwal, Shubhangi & Mehndiratta, Pulkit. (2018). A Comparative Study of Spam SMS Detection Using Machine Learning Classifiers. 1-7.
+
+**[4]** M. Jameel, Noor. (2018). SMS spam detection using association rule mining based on sms structural features. Journal of Theoretical and Applied Information Technology. 96.
+
+**[5]** Kaya, Yilmaz. (2018). Spam SMS’lerin filtrelenmesinde yeni bir yaklaşım: Motif örüntüler. Gazi Üniversitesi Fen Bilimleri Dergisi Part C: Tasarım ve Teknoloji. 6. 436-450.
+
+**[6]** Bäckman, D. (2019). EVALUATION OF MACHINE LEARNING ALGORITHMS FOR SMS SPAM FILTERING (Dissertation).
+
+**[7]** Pradeep Kumar Roy, Jyoti Prakash Singh, Snehasish Banerjee. (2019). Deep learning to filter SMS Spam. Future Generation Computer Systems. Volume 102. Pages 524-533.
+
+**[8]** Akshay Divakar, Sitaraa Krishnakumar. (2019). SMS Spam Detection using Tokenization and Feature Engineering. International Journal of Recent Technology and Engineering (IJRTE). Volume-8 Issue-3. Pages 6805-6807.
+
+**[9]** Tokenize Words and Sentences with NLTK. [Online].
+Available: https://www.guru99.com/tokenize-words-sentences-nltk.html.
+
+**[10]** Sable, M.S., & Kalavadekar, P.N. (2016). SMS Classification Based on Naïve Bayes Classifier and Semi-supervised Learning.
+
+**[11]** Ham or Spam? SMS Text Classification with Machine Learning. [Online].
+Available: https://towardsdatascience.com/sms-text-classification-a51defc2361c.
+
+**[12]** Popovac, Milivoje & Karanovic, Mirjana & Sladojevic, Srdjan & Arsenovic, Marko & Anderla, Andras. (2018). Convolutional Neural Network Based SMS Spam Detection. 1-4.
+
+**[13]** Kim, Hwa-Yeon & Lee, Jinsu & Yeo, Na & Astrid, Marcella & Lee, Seung-Ik & Kim, Young-Kil. (2018). CNN based Sentence Classification with Semantic Features using Word Clustering. 484-488.
+
+**[14]** Achieving Performance, Scalability, and Availability Objectives. [Online].
+Available: https://www.oracle.com/technetwork/middleware/coherence/coherence-sample-chapter-13259 1.pdf.
+
