@@ -294,5 +294,5 @@ Available: https://towardsdatascience.com/sms-text-classification-a51defc2361c.
 **[13]** Kim, Hwa-Yeon & Lee, Jinsu & Yeo, Na & Astrid, Marcella & Lee, Seung-Ik & Kim, Young-Kil. (2018). CNN based Sentence Classification with Semantic Features using Word Clustering. 484-488.
 
 **[14]** Achieving Performance, Scalability, and Availability Objectives. [Online].
-Available: https://www.oracle.com/technetwork/middleware/coherence/coherence-sample-chapter-13259 1.pdf.
+Available: https://www.oracle.com/technetwork/middleware/coherence/coherence-sample-chapter-132591.pdf.
 
