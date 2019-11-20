@@ -40,6 +40,11 @@ User: Any user that hasn’t been registered to the application.
 
 Registered User: Any user that has been registered to the application.
 
+## 1.4. Overview of the Document
+
+In this section, we tried to briefly discuss the aim of our project and give an insight on how we plan on approaching the task at hand. We put forward some important definitions that we will mention frequently throughout this document, in the glossary. In the General Overview section, we will talk about our development methodology and the user characteristics. The Software Requirements Specification section will be about external interface requirements(user interfaces, hardware interfaces, etc…), functional requirements, use case diagrams of these functional requirements, non-functional requirements, performance requirements, software system attributes and finally safety requirements. The document comes to an end with our references.
+
+
 	
 
 
