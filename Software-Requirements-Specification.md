@@ -112,11 +112,21 @@ Figure 1 shows the main functions performed by the admin, user and the registere
 **Initial Step by Step Description:**
 
 **1.** Initially, the admin must be registered to the application.
-
 **2.** From then on, “users” who get registered to the application will become “registered users”.
-
 **3.** The admin will need to log in to the application in order to be able to supervise the registered users, use his/her privileges and benefit from the services of the application.
-
 **4.** The registered users will need to log in to the application in order to benefit from the services of the application.
+
+### 3.2.2. Main Analysis Use Case
+
+**Use Case:**
+
+* See All SMSs
+* See Spam SMSs
+* Delete SMSs
+* Block Spam Sender
+* Unblock Spam Sender
+* See Blocked Sender
+* Search Contact
+* Search Keyword
 
 
