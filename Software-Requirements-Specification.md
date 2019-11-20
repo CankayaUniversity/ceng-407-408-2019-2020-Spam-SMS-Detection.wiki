@@ -101,4 +101,8 @@ Use Case:
 
 Diagram:
 
+![](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Spam-SMS-Detection/blob/master/img/profile_management.jpg)
+
+Figure 1: Profile Management Use Case
+
 
