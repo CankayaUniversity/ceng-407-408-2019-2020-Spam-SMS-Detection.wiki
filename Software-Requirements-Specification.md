@@ -50,8 +50,11 @@ In this section, we tried to briefly discuss the aim of our project and give an 
 
 The name of our project is Spam SMS Detection Mobile Application. The end product will filter and detect spam SMSs and place them into a spam inbox. The user will be able to block/unblock senders of his/her choice. Thus, he/she will not receive SMSs from the senders he/she has blocked. Our product will provide a much cleaner and relevant SMS inbox in addition to a safe and efficient text messaging experience.
 
+**2.1.1. Development Methodology**
 
-	
+We will follow a development methodology in which we will start by performing text preprocessing on the raw textual data. We plan on proceeding with tokenization and feature extraction (via the Bag of Words Model). After the text preprocessing, tokenization and feature extraction phases are complete, we will be ready to train our data set with the Naïve Bayes machine learning classifier. The React Native tool will enable us to carry our system to the mobile platform.
+
+
 
 
 
