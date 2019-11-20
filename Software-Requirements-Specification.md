@@ -191,4 +191,31 @@ Figure 3 shows the basic operations that can be performed by the admin. The admi
 
 **4.** Finally, the admin is capable of reactivating registered users that had been previously banned.
 
+### 3.2.4. Personal Information Use Case
+
+**Use Case:**
+
+* Update Name
+* Update Surname
+* Update Phone Number
+* Update Email
+* Update Password
+
+**Diagram:**
+
+![](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Spam-SMS-Detection/blob/master/img/personal_information.jpg)
+
+Figure 4: Personal Information Use Case
+
+**Brief Description:**
+
+Figure 4 shows the personal information update operations that the admin and registered users can perform. Name, surname, phone number, email and password are the personal information that the admin and registered users are able to update about themselves.
+
+**Initial Step by Step Description:**
+
+**1.** When there is a need for update regarding the personal information of the admin (these are name, surname, phone number, email and password), he/she can update this information via the Update Name, Update Surname, Update Phone Number, Update Email and Update Password use cases.
+
+**2.** Similar to the admin, registered users are also able to update their personal information via the use cases mentioned in step 1.
+
+
 
