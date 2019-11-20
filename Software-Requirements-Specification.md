@@ -46,6 +46,11 @@ In this section, we tried to briefly discuss the aim of our project and give an 
 
 # 2. General Overview
 
+## 2.1. Product Perspective
+
+The name of our project is Spam SMS Detection Mobile Application. The end product will filter and detect spam SMSs and place them into a spam inbox. The user will be able to block/unblock senders of his/her choice. Thus, he/she will not receive SMSs from the senders he/she has blocked. Our product will provide a much cleaner and relevant SMS inbox in addition to a safe and efficient text messaging experience.
+
+
 	
 
 
