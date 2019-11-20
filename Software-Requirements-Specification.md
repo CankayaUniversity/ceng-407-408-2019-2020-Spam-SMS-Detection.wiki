@@ -18,6 +18,56 @@
 
     * [2.1.1. Development Methodology](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Spam-SMS-Detection/wiki/Software-Requirements-Specification#211-development-methodology)
 
+  * [2.2. User Characteristics](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Spam-SMS-Detection/wiki/Software-Requirements-Specification#22-user-characteristics)
+
+    * [2.2.1. User](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Spam-SMS-Detection/wiki/Software-Requirements-Specification#221-user)
+
+    * [2.2.2. Registered User](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Spam-SMS-Detection/wiki/Software-Requirements-Specification#222-registered-user)
+
+    * [2.2.3. Admin](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Spam-SMS-Detection/wiki/Software-Requirements-Specification#223-admin)
+
+* [3. Software Requirements Specification](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Spam-SMS-Detection/wiki/Software-Requirements-Specification#3-software-requirements-specification)
+
+  * [3.1. External Interface Requirements](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Spam-SMS-Detection/wiki/Software-Requirements-Specification#31-external-interface-requirements)
+
+    * [3.1.1. User Interfaces](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Spam-SMS-Detection/wiki/Software-Requirements-Specification#311-user-interfaces)
+
+    * [3.1.2. Hardware Interfaces](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Spam-SMS-Detection/wiki/Software-Requirements-Specification#312-hardware-interfaces)
+
+    * [3.1.3. Software Interfaces](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Spam-SMS-Detection/wiki/Software-Requirements-Specification#313-software-interfaces)
+
+    * [3.1.4. Communication Interfaces](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Spam-SMS-Detection/wiki/Software-Requirements-Specification#314-communication-interfaces)
+
+  * [3.2. Functional Requirements](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Spam-SMS-Detection/wiki/Software-Requirements-Specification#32-functional-requirements)
+
+    * [3.2.1. Profile Management Use Case](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Spam-SMS-Detection/wiki/Software-Requirements-Specification#321-profile-management-use-case)
+
+    * [3.2.2. Main Analysis Use Case](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Spam-SMS-Detection/wiki/Software-Requirements-Specification#322-main-analysis-use-case)
+
+    * [3.2.3. User Management Use Case](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Spam-SMS-Detection/wiki/Software-Requirements-Specification#323-user-management-use-case)
+
+    * [3.2.4. Personal Information Use Case](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Spam-SMS-Detection/wiki/Software-Requirements-Specification#324-personal-information-use-case)
+
+  * [3.3. Non-functional Requirements](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Spam-SMS-Detection/wiki/Software-Requirements-Specification#33-non-functional-requirements)
+
+  * [3.4. Performance Requirements](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Spam-SMS-Detection/wiki/Software-Requirements-Specification#34-performance-requirements)
+
+  * [3.5. Software System Attributes](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Spam-SMS-Detection/wiki/Software-Requirements-Specification#35-software-system-attributes)
+
+    * [3.5.1. Portability](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Spam-SMS-Detection/wiki/Software-Requirements-Specification#351-portability)
+
+    * [3.5.2. Usability](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Spam-SMS-Detection/wiki/Software-Requirements-Specification#352-usability)
+
+    * [3.5.3. Adaptability](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Spam-SMS-Detection/wiki/Software-Requirements-Specification#353-adaptability)
+
+    * [3.5.4. Availability](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Spam-SMS-Detection/wiki/Software-Requirements-Specification#354-availability)
+
+    * [3.5.5. Scalability](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Spam-SMS-Detection/wiki/Software-Requirements-Specification#355-scalability)
+
+  * [3.6. Safety Requirements](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Spam-SMS-Detection/wiki/Software-Requirements-Specification#36-safety-requirements)
+
+* [4. References](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Spam-SMS-Detection/wiki/Software-Requirements-Specification#4-references)
+
 # Abstract
 
 This project is based on the development of a mobile application that will detect and filter SMS spam. The software will be developed inside a computer environment, where an emulator will test its adaptation to the mobile environment. Similar to all software development processes, the development process for this software will be approached with the utmost care and in detail. The development methodology, user characteristics, interface requirements, functional requirements, non-functional requirements, performance requirements, etc… will be clearly presented in this document, along with the necessary use cases that the software is expected to conform to. By preparing the correct software requirements specifications beforehand and creating an efficient work plan, the software development process for the here mentioned spam SMS detection mobile application is expected to follow a fluent and fast moving schedule.
