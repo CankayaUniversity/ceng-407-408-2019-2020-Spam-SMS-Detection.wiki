@@ -162,3 +162,33 @@ In Figure 2, the basic operations that can be performed by a registered user can
 
 **9.** The admin is capable of performing any operation that the registered user can perform.
 
+### 3.2.3. User Management Use Case
+
+**Use Case:**
+
+* Ban Registered User
+* Reactivate Registered User
+* List All Registered Users
+* List All Banned Users
+
+**Diagram:**
+
+![](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Spam-SMS-Detection/blob/master/img/user_management.jpeg)
+
+Figure 3: User Management Use Case
+
+**Brief Description:**
+
+Figure 3 shows the basic operations that can be performed by the admin. The admin is able to list all registered users, ban registered users that oppose a threat to the application or other registered users, list all banned users and reactive a registered user that he/she had previously banned.
+
+**Initial Step by Step Description:**
+
+**1.** The admin will have the ability to see a list of all registered users with the “List All Registered Users” use case.
+
+**2.** If the admin suspects that a certain registered user is opposing a threat to other registered users or the application itself, he/she has the ability to ban that registered user from the application.
+
+**3.** The admin also has the ability to see a list of the users that he/she had previously banned via the “List All Banned Users” use case.
+
+**4.** Finally, the admin is capable of reactivating registered users that had been previously banned.
+
+
