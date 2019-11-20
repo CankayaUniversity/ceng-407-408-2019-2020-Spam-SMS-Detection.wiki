@@ -112,8 +112,11 @@ Figure 1 shows the main functions performed by the admin, user and the registere
 **Initial Step by Step Description:**
 
 **1.** Initially, the admin must be registered to the application.
+
 **2.** From then on, “users” who get registered to the application will become “registered users”.
+
 **3.** The admin will need to log in to the application in order to be able to supervise the registered users, use his/her privileges and benefit from the services of the application.
+
 **4.** The registered users will need to log in to the application in order to benefit from the services of the application.
 
 ### 3.2.2. Main Analysis Use Case
@@ -129,4 +132,33 @@ Figure 1 shows the main functions performed by the admin, user and the registere
 * Search Contact
 * Search Keyword
 
+**Diagram:**
+
+![](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Spam-SMS-Detection/blob/master/img/main_analysis.jpeg)
+
+Figure 2: Main Analysis Use Case
+
+**Brief Description:**
+
+In Figure 2, the basic operations that can be performed by a registered user can be seen. A registered user has the ability to see all SMSs, see spam SMSs, delete SMSs, block spam senders, unblock spam senders, see blocked senders, search contacts and search keywords.
+
+**Initial Step by Step Description:**
+
+**1.** The registered user will be able to see all SMSs via a main inbox
+
+**2.** Should he/she choose to see the spam SMSs he/she has received, this will also be possible via a secondary inbox in which spam SMSs will be placed by the application
+
+**3.** The registered user will be able to delete SMSs from both the main inbox and the secondary inbox which contains the spam SMSs.
+
+**4.** The registered user will have the ability to block a sender from whom he/she does not want to receive text messages from.
+
+**5.** Step 4 is reversible, meaning that the registered user can unblock a sender that he/she had previously blocked, via the “Unblock Spam Sender” use case.
+
+**6.** The registered user will be provided the ability to see a list of the senders that he/she has chosen to block.
+
+**7.** If he/she would like to see the SMSs that have been sent by a certain sender, the registered user will be able to search for that sender via the “Search Sender” use case.
+
+**8.** Finally, the application includes a “Search Keyword” use case. With this use case, the registered user will be able to search for a certain keyword of his/her choosing among all the SMSs received from all senders.
+
+**9.** The admin is capable of performing any operation that the registered user can perform.
 
