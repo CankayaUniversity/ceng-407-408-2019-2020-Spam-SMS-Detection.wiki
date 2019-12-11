@@ -208,6 +208,11 @@ xxxxxxxxxxxxxxxxxx
 
 Above, Figure 4 displays the block diagram of our spam SMS detection mobile application system. The block diagram is composed of four main components (UI Design, Database Design, User Function Design and Admin Panel Design) and their sub-systems. Each of the main components is discussed below:
 
+### 3.1.1 UI Design
+
+The User Interface (UI) design is made to explain the interactions between the user (not registered) / registered user and the system. The UI design has six sub-systems:
+
+ * *Register Page Design:* Designed for users to register to the system using their personal information. Users who have registered to the system will become registered users.
 
 
 
