@@ -124,7 +124,7 @@ The second class is the Message class. Similar to the ID variable in the User cl
 
 *Actor(s): Admin, Registered User*
 
-**Precondition: The application must be launched and running.**
+**Precondition:** *The application must be launched and running.*
 
 Upon launching the application, the registered user will be face to face with the home page. The home page is actually the page where his/her inbox is presented to the registered user. There will be buttons that can direct the registered user to the spam inbox page and settings page. The registered user will be able to benefit from the services of the system from the home page (main inbox page), spam inbox page and settings page.
 
