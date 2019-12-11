@@ -212,8 +212,33 @@ Above, Figure 4 displays the block diagram of our spam SMS detection mobile appl
 
 The User Interface (UI) design is made to explain the interactions between the user (not registered) / registered user and the system. The UI design has six sub-systems:
 
- * *Register Page Design:* Designed for users to register to the system using their personal information. Users who have registered to the system will become registered users.
+ * **Register Page Design:** Designed for users to register to the system using their personal information. Users who have registered to the system will become registered users.
+ 
+ * **Login Page Design:** Designed for registered users to login to the system with their usernames and passwords.
 
+ * **All SMS Page Design:** Designed for registered users to see all of the legitimate text messages that they have received.
+
+ * **Spam Box Page Design:** Designed for registered users to see all of the spam text messages that they have received.
+
+ * **Settings Page Design:** Designed for registered users to update their personal information, see the list of other registered users that they have blocked, get help regarding the use of the application and possibly delete their account (if they do not wish to use the application anymore).
+
+ * **Blocked Users Page Design:** Designed for registered users to see the list of other registered users whom they have blocked.
+
+### 3.1.2 Database Design
+
+The Database Design is made in order to efficiently plan the storage of the data that is necessary for the operation of the system. The three sub-systems for the database design are: entities, tables and relations. We will have two entities: User and Message. The tables used for storing the User and Message entities will be related to each other.
+
+### 3.1.3 User Function Design
+
+The User Function Design describes the possible functions of the registered user. The six sub-systems indicate that registered users are able to update their personal information, delete a selected spam SMS, block a selected spam SMS sender, unblock a spam SMS sender that they had previously blocked, search for a sender of their choice and search for a certain keyword.
+
+### 3.1.4 Admin Panel Design
+
+The Admin Panel Design is used to explain the functions of the admin. The admin is capable of performing all of the functions that are done by the registered user (as also stated in the Software Requirements Specification document). In addition to these functions, the admin has two privileges. These privileges are shown with the sub-systems of the Admin Panel Design: See All Registered Users and Ban Registered User. The admin is able to view a list of all registered users (with their personal information such as phone number and email) along with their Status variable. Furthermore, the admin is able to ban registered users from the system by updating their Status variable to 0. Inversely, the admin can reactivate the account of a previously banned registered user by updating his/her Status variable to 1 again.
+
+## 3.2. User Interface
+
+This section of our report will concentrate on the buttons and layouts of the user interface pages. The design of these pages has been made in order to maintain a user-friendly user interface. The pages are the: Register Page, Login Page, All Messages Page, Spam Box Page, Settings Page and the Blocked Users Page.
 
 
 
