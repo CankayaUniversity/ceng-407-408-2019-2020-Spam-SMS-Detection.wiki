@@ -56,9 +56,7 @@
 
      * [3.2.6. Spam Box Page](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Spam-SMS-Detection/wiki/System-Design-Document#326-blocked-users-page)
 
-# 1. Introduction
 
-This report intends to inform and guide the user regarding the design of our software. The software design description and working procedures of our spam SMS detection mobile application will be presented throughout the report, in detail.
 
 ## 1.1. Purpose 
 
