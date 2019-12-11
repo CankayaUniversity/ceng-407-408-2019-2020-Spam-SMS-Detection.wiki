@@ -56,7 +56,9 @@
 
      * [3.2.6. Spam Box Page](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Spam-SMS-Detection/wiki/System-Design-Document#326-blocked-users-page)
 
+# 1. Introduction
 
+This report intends to inform and guide the user regarding the design of our software. The software design description and working procedures of our spam SMS detection mobile application will be presented throughout the report, in detail.
 
 ## 1.1. Purpose 
 
@@ -77,8 +79,42 @@ There will be a database within the server. The database will contain:
 * The SMSs of all registered users.
 All data inside the database will be kept strictly confidential for the privacy and security of our registered users.
 
+## 1.3. Glossary
 
 
+## 1.4. Overview of the Document
+
+Part 1 of this document has served as an introduction to the software design description of our project. Part 2 will focus on the problem that the project intends on resolving and the architecture of the system. Part 3 will concentrate on the block diagrams, which have been drawn based on the information gain that we have acquired throughout the Software Requirements Specification period of our project.
+
+## 1.5. Motivation
+
+As also mentioned in the Literature Review and Software Requirements Specification documents, our motivation for this project is to provide a safe and convenient text messaging environment for mobile phone users. The popularity and widespread use of SMS messaging has unfortunately created an opportunity for SMS spammers to exploit from mobile phone users and intrude their privacy. SMS spammers are on the quest to obtain the personal/confidential information (such as credit card numbers, passwords, contact lists, ...) of mobile phone users via the malware that they try to place inside their mobile phones. Links inside spam SMSs oppose a threat to mobile phone users because they may direct mobile phones to viruses or malware. In addition to SMS spam being a threat, it is also a waste of time and space for mobile phone users. It is possible to say that we all want to receive text messages that are legitimate with respect to our interests or potential interests. The mobile application we intend on developing is bound to create a safe, private and relevant SMS inbox and offer a convenient text messaging environment to all our registered users.
+
+# 2. DESIGN OVERVIEW
+
+## 2.1. Description of the Problem
+
+The problem that served as a driving factor for this project was the increase in the SMS traffic throughout the world. This increase brought along an increase in SMS spam. We carried out a thorough research during the Literature Review for our project and gained valuable information regarding what SMS spam is and how it can be handled. The negative effects of SMS spam have been discussed in detail, above in Part 1 of this document. With the mobile application that we are developing, we aim to get in the way of SMS spam and protect our registered users from the threats opposed to them by SMS spammers and keyloggers while allowing for a convenient and legitimate text messaging environment for everyone.
+
+## 2.2. Technologies Used
+
+The Naïve Bayes classifier for the spam SMS detection task will be implemented in the Python programming language. We will use Jupyter Notebook as the program development environment for Python. Once the spam SMS detection and filtration model is ready, we will use the React Native tool along with JavaScript to develop our spam SMS detection mobile application.
+
+## 2.3. Architecture Design
+
+Before proceeding any further, we would like to restate some of the contents that are inside our Literature Review and Software Requirements Specification documents in order to briefly discuss our dataset, and spam detection/filtration model. The proposed spam SMS detection mobile application will be developed for the English language, as this will allow us to appeal to the widest range of users. Our dataset will be the SMS Spam Collection Dataset from the UCI Machine Learning repository. [16] For the generation of our model:
+
+* Text preprocessing will be performed on the raw data,
+* Tokenization of words will be done,k
+* Feature extraction and vectorization (via the Bag of Words method in Python) will be done,
+* The dataset will be proportioned into 70:30 (in terms of training/testing),
+* 70 percent of the data will be used to train the model with the Naïve Bayes machine learning classifier,
+* 30 percent of the data will be used to test the trained model.
+
+The spam SMS detection model will be located inside a computer environment (which will be our server) and spam detection/filtration will be performed here. This will ultimately necessitate an efficient utilization of a database, which will also be located inside the server. There will be a client-server model in the system, where all mobile phones (that are using our application) will be clients that are acquiring services from the server. The SMSs of all registered users will stored inside the database, as they are received on mobile phones. Each SMS will be accessed from the database and put through our spam SMS detection model at the server. The value of the IsSpam Boolean variable (will be provided in the Class Diagram) for each SMS will be updated depending on the output of the spam SMS detection model. Based on the value of the IsSpam variable of a given SMS, that SMS will be shown to the registered user (who will be using the application on his/her mobile phone) as
+6
+either spam or legitimate. Spam SMSs will be placed inside the Spam Box while legitimate SMSs will be placed inside the All SMSs box.
+The general structure of our spam SMS detection model has been given above. Just for clarification, our application will not be designed for messaging (conversation) purposes. The application will be designed for detecting potential spam content inside the text messages that our registered users will have received. Thus, registered users will not be able to generate any kind of reply to the SMSs that they have received, by using our application
 
 
 
