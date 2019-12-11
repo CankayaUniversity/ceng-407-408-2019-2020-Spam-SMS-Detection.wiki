@@ -55,7 +55,31 @@
      * [3.2.5. Settings Page](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Spam-SMS-Detection/wiki/System-Design-Document#325-settings-page)
 
      * [3.2.6. Spam Box Page](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Spam-SMS-Detection/wiki/System-Design-Document#326-blocked-users-page)
-    
+
+# 1. Introduction
+
+This report intends to inform and guide the user regarding the design of our software. The software design description and working procedures of our spam SMS detection mobile application will be presented throughout the report, in detail.
+
+## 1.1. Purpose 
+
+The purpose of our Spam SMS Detection Mobile Application software is to maintain a safe, private and relevant text messaging environment in the world of telecommunication. None of us want to receive SMS messages that are not relevant with respect to our interests. The proposed software will detect and filter spam text messages received by the user, and allow for a more relevant and understandable SMS inbox. In addition, the personal and confidential information of the users of our software will be protected against the malicious intentions of SMS spammers, who are constantly trying to unwillingly access and obtain this information. With that said, we hope to contribute to the text messaging experience of our users in a way that is most user-friendly and convenient for them.
+
+## 1.2. Scope
+
+The spam SMS detection model will be based on the Naive Bayes classifier algorithm, which will be implemented in the Python programming language. Text preprocessing, tokenization and feature extraction techniques will be performed in cooperation with the Naive Bayes algorithm. The mobile application will be developed inside a computer environment, with the help of the React Native tool and JavaScript. The mobile application will rely on a server (computer) to carry out rapid spam SMS detection and filtration tasks.
+Registered users will be given access to two different SMS inboxes: one that contains all SMSs and one that contains solely the spam SMSs. The contents of a spam SMS will be hidden, unless the registered user would like to see it. For each spam SMS, registered users will be given a choice:
+
+* Delete the spam SMS.
+* Delete the spam SMS and block the sender.
+
+The user interface will include a settings page where registered users will be able to get help regarding the use of the application, update their personal information and see a list of the senders they have chosen to block. Here, they will be able to unblock senders that they had previously blocked. The user interface will be designed in a clear and user-friendly fashion that will allow registered users to benefit from the services of our application with ease.
+There will be a database within the server. The database will contain:
+
+* The registered users and their personal information that they have given to register to the system.
+* The SMSs of all registered users.
+All data inside the database will be kept strictly confidential for the privacy and security of our registered users.
+
+
 
 
 
