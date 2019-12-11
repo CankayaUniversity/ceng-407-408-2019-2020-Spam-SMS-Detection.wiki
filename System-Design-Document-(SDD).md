@@ -122,7 +122,7 @@ The second class is the Message class. Similar to the ID variable in the User cl
 
 ### 2.3.2. Description of the Problem
 
-**Actor(s): Admin, Registered User**
+*Actor(s): Admin, Registered User*
 
 **Precondition: The application must be launched and running.**
 
