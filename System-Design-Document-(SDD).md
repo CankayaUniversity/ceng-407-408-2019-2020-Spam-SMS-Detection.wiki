@@ -2,14 +2,34 @@
 
 * [1. Introduction](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Spam-SMS-Detection/wiki/System-Design-Document#1-introduction)
 
-  * [1.1. Purpose](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Spam-SMS-Detection/wiki/System-Design-Document#1a-Purpose)
+  * [1.1. Purpose](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Spam-SMS-Detection/wiki/System-Design-Document#11-purpose)
 
-  * [1.2. Scope](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Spam-SMS-Detection/wiki/System-Design-Document#1b-Scope)
+  * [1.2. Scope](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Spam-SMS-Detection/wiki/System-Design-Document#12-scope)
 
-  * [1.3. Glossary](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Spam-SMS-Detection/wiki/System-Design-Document#1c-Glossary)
+  * [1.3. Glossary](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Spam-SMS-Detection/wiki/System-Design-Document#13-glossary)
 
-  * [1.4. Overview of the Document](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Spam-SMS-Detection/wiki/System-Design-Document#1d-Overview-of-the-Document)
+  * [1.4. Overview of the Document](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Spam-SMS-Detection/wiki/System-Design-Document#14-overview-of-the-document)
 
-  * [1.5. Motivation](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Spam-SMS-Detection/wiki/System-Design-Document#1d-Motivation)
+  * [1.5. Motivation](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Spam-SMS-Detection/wiki/System-Design-Document#15-motivation)
+
+* [2. DESIGN OVERVIEW](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Spam-SMS-Detection/wiki/System-Design-Document#2-design-overview)
+
+  * [2.1. Description of the Problem](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Spam-SMS-Detection/wiki/System-Design-Document#21-description-of-the-problem)
+
+  * [2.2. Technologies Used](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Spam-SMS-Detection/wiki/System-Design-Document#22-technologies-used)
+
+  * [2.3. Architecture Design](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Spam-SMS-Detection/wiki/System-Design-Document#23-architecture-design)
+
+     * [2.3.1. Class Diagram](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Spam-SMS-Detection/wiki/System-Design-Document#231-class-diagram)
+
+     * [2.3.2. Home Page](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Spam-SMS-Detection/wiki/System-Design-Document#232-home-page)
+
+     * [2.3.3. Activity Diagram](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Spam-SMS-Detection/wiki/System-Design-Document#233-activity-diagram)
+
+     * [2.3.4. Project Plan](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Spam-SMS-Detection/wiki/System-Design-Document#234-project-plan)
+
+   * [2.4. System Operation](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Spam-SMS-Detection/wiki/System-Design-Document#24-system-operation)
+
+
 
 
