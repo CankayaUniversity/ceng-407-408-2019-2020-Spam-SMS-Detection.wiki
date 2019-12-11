@@ -128,6 +128,77 @@ Actor(s): Admin, Registered User
 
 Upon launching the application, the registered user will be face to face with the home page. The home page is actually the page where his/her inbox is presented to the registered user. There will be buttons that can direct the registered user to the spam inbox page and settings page. The registered user will be able to benefit from the services of the system from the home page (main inbox page), spam inbox page and settings page.
 
+**Basic Sequence:**
+
+**1.** After launching the application, the home page (inbox page) will be visible to the registered user.
+
+**2.** The sender (will be shown with his/her name in the contact list or just his/her phone number, given that he/she is not in the contact list) of each SMS will be seen as a label on the SMS. The first few words of the contents of the text messages will be visible as a preview.
+
+**3.** Clicking on an SMS will open the contents of it.
+
+**4.** In the home page, each SMS will have a trash can icon next to it. The registered user can choose to delete a given SMS by clicking on this trash can.
+
+**5.** Via the buttons on the home page, the registered user can navigate between the home page (inbox page), spam inbox page and the settings page.
+
+### 2.3.3. Activity Diagram
+
+XXXXXXXXXXXXXXXXXXXXXXXXX
+
+*Figure2: The activity diagram for the spam SMS detection mobile application*
+
+Upon launching the application, the registered user will be face to face with the home page where he/she can see all of the SMSs that he/she has received. Once he/she clicks the spam inbox button, he/she will be directed to the spam SMS inbox. If there are spam SMSs present at the moment, they will be displayed. Otherwise, an empty spam inbox will be displayed and the registered user will exit the system. In the case where spam SMSs are present, a choice as to whether he/she wants to delete a given spam SMS will be given to the registered user for each spam SMS. This will be possible through the trash can icon that will be placed next to each spam SMS. Once the registered user has deleted the SMS(s) that he/she had chosen to delete, he/she will exit the system.
+
+### 2.3.4. Project Plan
+
+
+*The Gantt chart of our work plan is given below:*
+
+xxxxxxxxxxxxxxxxxxxxxxxxxx
+
+*Figure 3: The Gantt chart of the project work plan.*
+
+There will be various tasks and assignments throughout the software development process. As team members, we will participate in all of these tasks and assignments together, as a team. However, dividing the workload between team members is bound to increase our efficiency and raise self-awareness for us all. We have shown the dividing of the workload on the above Gantt chart and aim to follow the given project work plan.
+
+**Code Lookup and Research:** The task in which we will research new algorithms, code snippets and techniques that are of potential use for our project.
+
+**Review of Codes:** The task in which we will review and reconsider our code for accuracy and compatibility.
+
+**Preparing Workload Plan:** The preparation of the weekly and monthly workload distribution between team members. This will be updated as the tasks and assignments are completed.
+
+**SRS and SDD Finalization:** Making updates to the SRS and SDD documents based on change of needs and design renewals.
+
+**Preparing Test Plan:** The preparation of the test cases in the Test Design Specifications document once they are properly designed and classified.
+
+**Testing and Maintenance:** Checking for errors and testing undesired conditions.
+
+**Software Design:** User interface and functionality design based on user requirements.
+
+**Software Implementation and Testing:** Forming the components of the software and testing their functionality.
+
+**Testing and Release:** Final tests for functionality, fixing bugs and making possible improvements. Release of the final product.
+
+**Final Project Report and Demo Video:** Recording a video of the developed software in demo format. The video will then be uploaded to Youtube.
+
+**Project Presentation Preparation:** Preparation of the presentation slides and presentation rehearsals.
+
+## 2.4. System Operation
+
+For each spam SMS, the registered user will be given a choice as to whether he/she wants to simply delete the spam SMS or block the sender also. This functionality will be provided with the aid of a pop-up window. The window will include two buttons with one labeled “Delete” and the other labeled “Delete and Block”. In the future, the registered user may want to unblock a sender whom he/she had blocked previously. This functionality is also provided. From the home page, navigation to the settings page is possible through an icon that represents settings. At the settings page, the registered user will be offered a button. By pressing this button, the registered user will be able to see a list of the senders that he/she had blocked in the past. Next to each sender, an icon will be present. Clicking on that icon will unblock that sender.
+In addition to registered users being able to block each other, the admin has the privilege of banning registered users of his/her choice, from the system. If the admin suspects any threats from a given registered user, he/she will update the Status variable of that registered user via the UpdateUserStatus(User) function. Once the value of the Status variable for a given registered user has been updated to 0 by the admin, that registered user will be banned from the system and will not be able to benefit from the services provided by the system.
+Finally, changes in the personal information of registered users need to be known and updated in the database. Username, password, phone number and email changes will be handled with a personal information button (that will direct the registered user to a page where he/she can update the changes in his/her personal information) in the settings page. The registered user will be able to update his/her personal information there. Updates in the personal information of the registered user will be automatically transferred to our database on our server.
+
+# 3. Use Case Realizations
+
+## 3.1. Spam SMS Detection Mobile Application System
+
+xxxxxxxxxxxxxxxxxx
+
+*Figure 4: The Spam SMS Detection Mobile Application System*
+
+Above, Figure 4 displays the block diagram of our spam SMS detection mobile application system. The block diagram is composed of four main components (UI Design, Database Design, User Function Design and Admin Panel Design) and their sub-systems. Each of the main components is discussed below:
+
+
+
 
 
 
