@@ -82,7 +82,7 @@ All data inside the database will be kept strictly confidential for the privacy 
 
 ## 1.3. Glossary
 
-XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
+![](C:\Users\Berkcan\Desktop\407\glossary)
 
 ## 1.4. Overview of the Document
 
