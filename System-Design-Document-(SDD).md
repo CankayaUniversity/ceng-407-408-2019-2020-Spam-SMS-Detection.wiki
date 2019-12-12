@@ -240,6 +240,82 @@ The Admin Panel Design is used to explain the functions of the admin. The admin 
 
 This section of our report will concentrate on the buttons and layouts of the user interface pages. The design of these pages has been made in order to maintain a user-friendly user interface. The pages are the: Register Page, Login Page, All Messages Page, Spam Box Page, Settings Page and the Blocked Users Page.
 
+### 3.2.1. Register Page
+
+XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
+
+*Figure 5: The Register Page.*
+
+The Register Page is presented above, in Figure 5. This page has been designed for non-registered users to register to the system, and thus become registered users. During registration, the users select a username and password for themselves. Their username and password pair will be used by registered users to login to the system and benefit from its services. Phone number and e-mail are the two other pieces of information that are required for registration. Registered users will be able to change/update their username, password, phone number and/or email in the future; if necessary.
+
+### 3.2.2. Login Page
+
+XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
+
+*Figure 6: The Login Page.*
+
+Figure 6 displays the Login Page. This page is for registered users to login to the system and start benefiting from its services. Registered users who are viewing this page will have already registered to the system and decided on their username and password. They will enter their username and password, and click on the “Login” button. Then, they will be logged in to the system.
+
+### 3.2.3. All Messages Page
+
+XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
+
+*Figure 7: The All Messages Page.*
+
+Above, Figure 7 shows the All Messages Page. Upon logging in, this is the page that the registered users will be face to face with. Thus, the All Messages Page will also serve as the home page of the application. In this page, the registered users will be able to view the legitimate text messages that they have received. The first few words of each SMS will be shown as a preview of that SMS. Clicking on an SMS will open it and view its full contents. Next to each SMS, there is a trash can icon. Clicking on the trash can icon that is next to a particular SMS will delete that SMS. Above the “All Messages” text, there are two buttons: All SMSs and Spam Box. The “All SMSs’’ button is used to navigate to the All Messages Page while the “Spam Box” button is used to navigate to the Spam Box Page (will be presented below). Next to the “All Messages” text, there is a gear icon. Clicking on this gear icon will take the registered user to the Settings Page (which will also be presented below). These are the functionalities of the All Messages Page.
+
+### 3.2.4. Spam Box Page
+
+*Figure 8: The Spam Box Page.*
+
+Figure 8 shows the Spam Box Page. This page has been designed for registered users to be able to view the spam text messages that they have received. Navigation between the All Messages Page and the Spam Box Page is possible with the help of the “All SMSs” and “Spam Box” buttons. As mentioned previously, the “All SMSs” button will take the registered user to the All Messages Page, while the ‘Spam Box” button will take the registered user to the Spam Box Page. Unlike legitimate text messages, the first few words of spam SMSs are not displayed as a preview. Instead, the string “SPAM!” is displayed for each spam SMS. Similar to legitimate SMSs, each spam SMS has a trash can icon next to it. The functionality of the trash can icon that is next to spam SMSs is a bit different than the functionality of the one next to legitimate SMSs. Clicking on the trash can icon that is next a particular spam SMS will open up a pop-up window. This pop-up window will give the registered user a choice as to whether he/she wants to simply delete that particular spam SMS, or block its sender in addition to deleting it. Finally, the gear icon that is next to the “Spam Box” text is used to navigate to the Settings Page, which is presented below in section 3.2.5 of this document.
+
+### 3.2.5. Settings Page
+
+*Figure 9: The Settings Page.*
+
+The Settings Page, which is given in Figure 9, has been designed to enhance the functionality of our spam SMS detection mobile application. Similar to the All Messages Page and Spam Box Page; the “All SMSs” button, “Spam Box” button and the gear button (icon) are present. As mentioned previously, these three buttons are for navigation between the All Messages Page, Spam Box Page and the Settings Page. The Settings Page contains four different options: Personal Information, Blocked Users, Help and Delete My Account. Clicking on the “Personal Information” option will take the registered user to a page where he/she can change or update his/her personal information such as username, password, phone number and/or e-mail. The “Blocked Users” option will navigate the registered user to a page where he/she can view a list of the registered users that he/she had previously blocked. The “Help” option is for registered users to obtain information regarding the use of the application. Lastly, the “Delete My Account” option will enable registered users, which do not want to benefit from the services of the system anymore, to delete their accounts.
+
+### 3.2.6. Blocked Users Page
+
+*Figure 10: The Blocked Users Page*
+
+Above in Figure 10, the Blocked Users Page is given. The Blocked Users Page is reachable through the Settings Page. To navigate back to the Settings Page, the registered user needs to click on the gear icon that is next to the “Blocked Users” text. At the Blocked Users Page, the list of the registered users that he/she had previously blocked is shown to the registered user. Next to each blocked registered user, there is an icon. By clicking on the icon that is next to a particular blocked registered user, that registered user can be unblocked. These are the functionalities of the Blocked Users Page.
+
+# 4. References
+
+**[1]** Nagwani, N. K., &Sharaff, A. (2017). SMS spam filtering and thread identification using bi-level text classification and clustering techniques. Journal of Information Science, 43(1), 75–87.
+
+**[2]** D. Delvia Arifin, Shaufiah and M. A. Bijaksana, "Enhancing spam detection on mobile phone Short Message Service (SMS) performance using FP-growth and Naive Bayes Classifier," 2016 IEEE Asia Pacific Conference on Wireless and Mobile (APWiMob), Bandung, 2016, pp. 80-84.
+
+**[3]** Bakliwal, Aditya & Agarwal, Shubhangi&Mehndiratta, Pulkit. (2018). A Comparative Study of Spam SMS Detection Using Machine Learning Classifiers. 1-7.
+
+**[4]** M. Jameel, Noor. (2018). SMS spam detection using association rule mining based on sms structural features. Journal of Theoretical and Applied Information Technology. 96.
+
+**[5]** Kaya, Yilmaz. (2018). Spam SMS’lerinfiltrelenmesindeyenibiryaklaşım: Motif örüntüler. GaziÜniversitesi Fen BilimleriDergisi Part C:TasarımveTeknoloji. 6. 436-450.
+
+**[6]** Bäckman, D. (2019). EVALUATION OF MACHINE LEARNING ALGORITHMS FOR SMS SPAM FILTERING (Dissertation).
+
+**[7]** Pradeep Kumar Roy, Jyoti Prakash Singh, Snehasish Banerjee. (2019). Deep learning to filter SMS Spam. Future Generation Computer Systems. Volume 102.Pages 524-533.
+
+**[8]** Akshay Divakar, Sitaraa Krishnakumar. (2019). SMS Spam Detection using Tokenization and Feature Engineering. International Journal of Recent Technology and Engineering (IJRTE). Volume-8 Issue-3. Pages 6805-6807.
+
+**[9]** Tokenize Words and Sentences with NLTK. [Online]. Available: https://www.guru99.com/tokenize-words-sentences-nltk.html.
+
+**[10]** Sable, M.S., &Kalavadekar, P.N. (2016). SMS Classification Based on Naïve Bayes Classifier and Semi-supervised Learning.
+
+**[11]** Ham or Spam? SMS Text Classification with Machine Learning. [Online]. Available: https://towardsdatascience.com/sms-text-classification-a51defc2361c.
+
+**[12]** Popovac, Milivoje &Karanovic, Mirjana &Sladojevic, Srdjan&Arsenovic, Marko &Anderla, Andras. (2018). Convolutional Neural Network Based SMS Spam Detection. 1-4.
+
+**[13]** Kim, Hwa-Yeon & Lee, Jinsu& Yeo, Na & Astrid, Marcella & Lee, Seung-Ik& Kim, Young-Kil. (2018). CNN based Sentence Classification with Semantic Features using Word Clustering. 484-488.
+
+**[14]** Implementing a Multinomial Naive Bayes Classifier from Scratch with Python. [Online]. Available: https://medium.com/@johnm.kovachi/implementing-a-multinomial-naive-bayes-classifier-from-scratch-with-python-e70de6a3b92e.
+
+**[15]** Introduction to Logistic Regression. [Online]. Available: https://towardsdatascience.com/introduction-to-logistic-regression-66248243c148.
+
+**[16]** SMS Spam Collection Data Set. [Online].
+Available: https://archive.ics.uci.edu/ml/datasets/sms+spam+collection.
 
 
 
