@@ -1,8 +1,8 @@
 # Table of Contents
 
-* [1. Introduction](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Spam-SMS-Detection/wiki/System-Design-Document#1-introduction)
+* [1. Introduction](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Spam-SMS-Detection/wiki/System-Design-Document-(SDD)#1-introduction)
 
-  * [1.1. Purpose](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Spam-SMS-Detection/wiki/System-Design-Document#11-purpose)
+  * [1.1. Purpose](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Spam-SMS-Detection/wiki/System-Design-Document-(SDD)#11-purpose)
 
   * [1.2. Scope](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Spam-SMS-Detection/wiki/System-Design-Document#12-scope)
 
