@@ -82,7 +82,7 @@ All data inside the database will be kept strictly confidential for the privacy 
 
 ## 1.3. Glossary
 
-![](CankayaUniversity/ceng-407-408-2019-2020-Spam-SMS-Detection/ceng-407-408-2019-2020-Spam-SMS-Detection/img/glossary.PNG)
+![](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Spam-SMS-Detection/blob/master/img/glossary.PNG)
 
 ## 1.4. Overview of the Document
 
