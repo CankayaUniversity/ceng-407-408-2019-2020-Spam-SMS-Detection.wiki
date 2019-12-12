@@ -94,7 +94,7 @@ Part 1 of this document has served as an introduction to the software design des
 
 As also mentioned in the Literature Review and Software Requirements Specification documents, our motivation for this project is to provide a safe and convenient text messaging environment for mobile phone users. The popularity and widespread use of SMS messaging has unfortunately created an opportunity for SMS spammers to exploit from mobile phone users and intrude their privacy. SMS spammers are on the quest to obtain the personal/confidential information (such as credit card numbers, passwords, contact lists, ...) of mobile phone users via the malware that they try to place inside their mobile phones. Links inside spam SMSs oppose a threat to mobile phone users because they may direct mobile phones to viruses or malware. In addition to SMS spam being a threat, it is also a waste of time and space for mobile phone users. It is possible to say that we all want to receive text messages that are legitimate with respect to our interests or potential interests. The mobile application we intend on developing is bound to create a safe, private and relevant SMS inbox and offer a convenient text messaging environment to all our registered users.
 
-# 2. DESIGN OVERVIEW
+# 2. Design Overview
 
 ## 2.1. Description of the Problem
 
