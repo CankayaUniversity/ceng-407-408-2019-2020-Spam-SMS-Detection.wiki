@@ -12,7 +12,7 @@
 
   * [1.5. Motivation](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Spam-SMS-Detection/wiki/System-Design-Document-(SDD)#15-motivation)
 
-* [2. DESIGN OVERVIEW](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Spam-SMS-Detection/wiki/System-Design-Document-(SDD)#2-design-overview)
+* [2. Design Overview](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Spam-SMS-Detection/wiki/System-Design-Document-(SDD)#2-design-overview)
 
   * [2.1. Description of the Problem](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Spam-SMS-Detection/wiki/System-Design-Document-(SDD)#21-description-of-the-problem)
 
@@ -55,6 +55,8 @@
      * [3.2.5. Settings Page](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Spam-SMS-Detection/wiki/System-Design-Document-(SDD)#325-settings-page)
 
      * [3.2.6. Spam Box Page](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Spam-SMS-Detection/wiki/System-Design-Document-(SDD)#326-blocked-users-page)
+
+* [4. References](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Spam-SMS-Detection/wiki/System-Design-Document-(SDD)#4-references)
 
 # 1. Introduction
 
