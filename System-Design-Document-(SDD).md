@@ -274,7 +274,7 @@ Figure 8 shows the Spam Box Page. This page has been designed for registered use
 
 ### 3.2.5. Settings Page
 
-![](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Spam-SMS-Detection/blob/master/img/SettingPage.JPG)
+![](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Spam-SMS-Detection/blob/master/img/SettingsPage.JPG)
 
 *Figure 9: The Settings Page.*
 
@@ -282,7 +282,7 @@ The Settings Page, which is given in Figure 9, has been designed to enhance the 
 
 ### 3.2.6. Blocked Users Page
 
-![](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Spam-SMS-Detection/blob/master/img/BlockedUsersPage.JPG)
+![](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Spam-SMS-Detection/blob/master/img/BlockedUserPage.JPG)
 
 *Figure 10: The Blocked Users Page*
 
