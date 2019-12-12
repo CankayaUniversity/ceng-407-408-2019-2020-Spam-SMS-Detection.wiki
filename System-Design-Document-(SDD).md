@@ -107,7 +107,7 @@ The Naïve Bayes classifier for the spam SMS detection task will be implemented 
 Before proceeding any further, we would like to restate some of the contents that are inside our Literature Review and Software Requirements Specification documents in order to briefly discuss our dataset, and spam detection/filtration model. The proposed spam SMS detection mobile application will be developed for the English language, as this will allow us to appeal to the widest range of users. Our dataset will be the SMS Spam Collection Dataset from the UCI Machine Learning repository. [16] For the generation of our model:
 
 * Text preprocessing will be performed on the raw data,
-* Tokenization of words will be done,k
+* Tokenization of words will be done,
 * Feature extraction and vectorization (via the Bag of Words method in Python) will be done,
 * The dataset will be proportioned into 70:30 (in terms of training/testing),
 * 70 percent of the data will be used to train the model with the Naïve Bayes machine learning classifier,
