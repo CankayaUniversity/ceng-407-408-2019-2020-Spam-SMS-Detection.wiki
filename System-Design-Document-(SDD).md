@@ -119,7 +119,7 @@ The general structure of our spam SMS detection model has been given above. Just
 
 ### 2.3.1. Class Diagram
 
-XXXXXXXXXXXXXXXXXXXXXXXXX
+![](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Spam-SMS-Detection/blob/master/img/ClassDiagram.JPG)
 
 *Figure 1: The class diagram displaying the functions of the spam SMS detection mobile application.*
 
@@ -151,7 +151,7 @@ Upon launching the application, the registered user will be face to face with th
 
 ### 2.3.3. Activity Diagram
 
-XXXXXXXXXXXXXXXXXXXXXXXXX
+![](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Spam-SMS-Detection/blob/master/img/ActivityDiagram.JPG)
 
 *Figure2: The activity diagram for the spam SMS detection mobile application*
 
@@ -162,7 +162,7 @@ Upon launching the application, the registered user will be face to face with th
 
 *The Gantt chart of our work plan is given below:*
 
-xxxxxxxxxxxxxxxxxxxxxxxxxx
+![](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Spam-SMS-Detection/blob/master/img/workplan.JPG)
 
 *Figure 3: The Gantt chart of the project work plan.*
 
@@ -202,7 +202,7 @@ Finally, changes in the personal information of registered users need to be know
 
 ## 3.1. Spam SMS Detection Mobile Application System
 
-xxxxxxxxxxxxxxxxxx
+![](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Spam-SMS-Detection/blob/master/img/ssdmas.JPG)
 
 *Figure 4: The Spam SMS Detection Mobile Application System*
 
@@ -242,7 +242,7 @@ This section of our report will concentrate on the buttons and layouts of the us
 
 ### 3.2.1. Register Page
 
-XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
+![](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Spam-SMS-Detection/blob/master/img/RegisterPage.JPG)
 
 *Figure 5: The Register Page.*
 
@@ -250,7 +250,7 @@ The Register Page is presented above, in Figure 5. This page has been designed f
 
 ### 3.2.2. Login Page
 
-XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
+![](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Spam-SMS-Detection/blob/master/img/LoginPage.JPG)
 
 *Figure 6: The Login Page.*
 
@@ -258,7 +258,7 @@ Figure 6 displays the Login Page. This page is for registered users to login to 
 
 ### 3.2.3. All Messages Page
 
-XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
+![](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Spam-SMS-Detection/blob/master/img/AllMassagePage.JPG)
 
 *Figure 7: The All Messages Page.*
 
@@ -266,17 +266,23 @@ Above, Figure 7 shows the All Messages Page. Upon logging in, this is the page t
 
 ### 3.2.4. Spam Box Page
 
+![](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Spam-SMS-Detection/blob/master/img/SpamBoxPage.JPG)
+
 *Figure 8: The Spam Box Page.*
 
 Figure 8 shows the Spam Box Page. This page has been designed for registered users to be able to view the spam text messages that they have received. Navigation between the All Messages Page and the Spam Box Page is possible with the help of the “All SMSs” and “Spam Box” buttons. As mentioned previously, the “All SMSs” button will take the registered user to the All Messages Page, while the ‘Spam Box” button will take the registered user to the Spam Box Page. Unlike legitimate text messages, the first few words of spam SMSs are not displayed as a preview. Instead, the string “SPAM!” is displayed for each spam SMS. Similar to legitimate SMSs, each spam SMS has a trash can icon next to it. The functionality of the trash can icon that is next to spam SMSs is a bit different than the functionality of the one next to legitimate SMSs. Clicking on the trash can icon that is next a particular spam SMS will open up a pop-up window. This pop-up window will give the registered user a choice as to whether he/she wants to simply delete that particular spam SMS, or block its sender in addition to deleting it. Finally, the gear icon that is next to the “Spam Box” text is used to navigate to the Settings Page, which is presented below in section 3.2.5 of this document.
 
 ### 3.2.5. Settings Page
 
+![](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Spam-SMS-Detection/blob/master/img/SettingPage.JPG)
+
 *Figure 9: The Settings Page.*
 
 The Settings Page, which is given in Figure 9, has been designed to enhance the functionality of our spam SMS detection mobile application. Similar to the All Messages Page and Spam Box Page; the “All SMSs” button, “Spam Box” button and the gear button (icon) are present. As mentioned previously, these three buttons are for navigation between the All Messages Page, Spam Box Page and the Settings Page. The Settings Page contains four different options: Personal Information, Blocked Users, Help and Delete My Account. Clicking on the “Personal Information” option will take the registered user to a page where he/she can change or update his/her personal information such as username, password, phone number and/or e-mail. The “Blocked Users” option will navigate the registered user to a page where he/she can view a list of the registered users that he/she had previously blocked. The “Help” option is for registered users to obtain information regarding the use of the application. Lastly, the “Delete My Account” option will enable registered users, which do not want to benefit from the services of the system anymore, to delete their accounts.
 
 ### 3.2.6. Blocked Users Page
+
+![](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Spam-SMS-Detection/blob/master/img/BlockedUsersPage.JPG)
 
 *Figure 10: The Blocked Users Page*
 
