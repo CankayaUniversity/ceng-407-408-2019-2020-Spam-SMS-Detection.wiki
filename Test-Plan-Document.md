@@ -1,3 +1,21 @@
+# Table of Contents
+
+* [1. Introduction](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Spam-SMS-Detection/wiki/Test-Plan-Document#1-introduction)
+
+  * [1.1. Version Control](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Spam-SMS-Detection/wiki/Test-Plan-Document#11-version-control)
+
+  * [1.2. Overview](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Spam-SMS-Detection/wiki/Test-Plan-Document#12-overview)
+
+  * [1.3. Scope](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Spam-SMS-Detection/wiki/Test-Plan-Document#13-scope)
+
+  * [1.4. Terminology](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Spam-SMS-Detection/wiki/Test-Plan-Document#14-terminology)
+
+* [2. Features To Be Tested](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Spam-SMS-Detection/wiki/Test-Plan-Document#2-features-to-be-tested)
+
+  * [2.1. Graphical User Interface (GUI)](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Spam-SMS-Detection/wiki/Test-Plan-Document#21-graphical-user-interface-gui)
+
+     * [2.1.1. Sign Up (GUI.SU)](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Spam-SMS-Detection/wiki/Test-Plan-Document#211-sign-up-guisu)
+
 # 1. Introduction
 
 ## 1.1. Version Control
