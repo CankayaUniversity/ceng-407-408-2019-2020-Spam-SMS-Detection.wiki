@@ -72,3 +72,68 @@ Once the user clicks the Delete My Account button, the user’s account should b
 
 The user should be able to successfully change his/her telephone number, email and password upon clicking the Change Telephone Number, Change Email and Change Password buttons respectively.
 
+# 3. Item Pass/Fail Criteria
+
+Describe the general rule to use to decide when a test case passes and when it fails.
+
+## Exit Criteria
+
+Describe under what conditions the testing of the product is considered successful. Some examples are:
+
+* 100% of the test cases are executed
+* 95% of the test cases passed
+* All High and Medium Priority test cases passed
+
+# 4. Test Design Specification
+
+## 4.1. Graphical User Interface (GUI)
+
+### 4.1.1. Test Cases
+
+![](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Spam-SMS-Detection/blob/master/img/test_cases.png)
+
+# 5. Detailed Test Cases
+
+## 5.1. GUI.SU
+
+![](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Spam-SMS-Detection/blob/master/img/gui.su.png)
+
+## 5.2. GUI.LG
+
+![](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Spam-SMS-Detection/blob/master/img/gui.lg.png)
+
+### 5.3.1. GUI.AM.DP
+
+![](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Spam-SMS-Detection/blob/master/img/gui.am.dp.png)
+
+### 5.3.2. GUI.AM.DT
+
+![](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Spam-SMS-Detection/blob/master/img/gui.am.dt.png)
+
+### 5.4.1. GUI.SB.DP
+
+![](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Spam-SMS-Detection/blob/master/img/gui.sb.dp.png)
+
+### 5.4.2. GUI.SB.DT
+
+![](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Spam-SMS-Detection/blob/master/img/gui.sb.dt.png)
+
+### 5.5.1. GUI.SG.UIB
+
+![](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Spam-SMS-Detection/blob/master/img/gui.sg.uib.png)
+
+### 5.5.2. GUI.SG.HPW
+
+![](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Spam-SMS-Detection/blob/master/img/gui.sg.hpw.png)
+
+### 5.5.3. GUI.SG.LB
+
+![](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Spam-SMS-Detection/blob/master/img/gui.sg.lb.png)
+
+### 5.5.4. GUI.SG.DMAB
+
+![](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Spam-SMS-Detection/blob/master/img/gui.sg.dmab.png)
+
+## 5.6. GUI.UI
+
+![](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Spam-SMS-Detection/blob/master/img/gui.ui.png)
