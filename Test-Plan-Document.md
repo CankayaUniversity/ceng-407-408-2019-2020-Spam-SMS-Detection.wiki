@@ -3,3 +3,72 @@
 ## 1.1. Version Control
 
 ![](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Spam-SMS-Detection/blob/master/img/version_control.png)
+
+## 1.2. Overview
+
+With this document, we aim to test the functionalities of our mobile application, to check whether they fulfill the promises made in the CENG407 phase of the project. Each of the pages in our spam SMS detection mobile application will be put through a test.
+
+## 1.3. Scope
+
+The document will include tests for the sign up, login, all messages, spam box, settings and user information pages. All of the pages mentioned here have their own set of functionalities. Thus, each page and its functionalities will be observed in detail.
+
+## 1.4. Terminology
+
+![](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Spam-SMS-Detection/blob/master/img/terminology.png)
+
+# 2. Features To Be Tested
+
+## 2.1. Graphical User Interface (GUI)
+
+The graphical user interface of our spam SMS detection mobile application consists of six pages, which the user will use to interact with the system. These pages are the Sign Up (SU), Login (LG), All Messages (AM), Spam Box (SB), Settings (SG) and the User Information (UI) pages. Each of these pages are briefly described below:
+
+### 2.1.1. Sign Up (GUI.SU)
+
+Once the user enters his/her personal information and clicks the Sign Up button, his/her account should be successfully created.
+
+### 2.1.2. Login (GUI.LG)
+
+Once the user enters his/her email and password and clicks the Login button , his/her session should start successfully.
+
+### 2.1.3. All Messages (GUI.AM)
+
+### 2.1.3.1. Display (GUI.AM.DP) (Subfeature of 2.1.3)
+
+Upon logging in, the user should be able to view all of the text messages that are currently present inside his/her device. Clicking on a given text message should trigger a pop-up window in which the full content of that particular text message is shown.
+
+### 2.1.3.2. Delete (GUI.AM.DT) (Subfeature of 2.1.3)
+
+The user should be able to successfully delete a text message of his/her choosing, upon sliding left on that particular text message and clicking the delete button.
+
+## 2.1.4. Spam Box (SB)
+
+### 2.1.4.1. Display (GUI.SB.DP) (Subfeature of 2.1.4)
+
+Upon clicking the Spam Box button, the user should be able to view all of the spam messages that are currently present inside his/her device.
+
+### 2.1.4.2. Delete (GUI.SB.DT) (Subfeature of 2.1.4)
+
+The user should be able to successfully delete a spam text message of his/her choosing, upon sliding left on that particular spam text message and clicking the delete button.
+
+## 2.1.5. Settings (SG)
+
+### 2.1.5.1. User Information Button (GUI.SG.UIB)
+
+The user should be able to successfully access the User Information page after clicking the User Information Button.
+
+### 2.1.5.2. Help Pop-up Window (GUI.SG.HPW)
+
+The user should be able to successfully access the Help Pop-up Window after clicking the Help button.
+
+### 2.1.5.3. Logout Button (GUI.SG.LB)
+
+The user’s session should successfully end upon clicking the Logout Button. Then, the Login page should be displayed.
+
+### 2.1.5.4. Delete My Account Button (GUI.SG.DMAB)
+
+Once the user clicks the Delete My Account button, the user’s account should be permanently deleted from the database and he/she should not be able to login to the system. After the permanent deletion of the account, the Login page should be displayed.
+
+## 2.1.6. User Information (GUI.UI)
+
+The user should be able to successfully change his/her telephone number, email and password upon clicking the Change Telephone Number, Change Email and Change Password buttons respectively.
+
