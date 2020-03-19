@@ -16,6 +16,16 @@
 
      * [2.1.1. Sign Up (GUI.SU)](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Spam-SMS-Detection/wiki/Test-Plan-Document#211-sign-up-guisu)
 
+     * [2.1.2. Login (GUI.LG)](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Spam-SMS-Detection/wiki/Test-Plan-Document#212-login-guilg)
+
+     * [2.1.3. All Messages (GUI.AM)](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Spam-SMS-Detection/wiki/Test-Plan-Document#213-all-messages-guiam)
+
+        * [2.1.3.1. Display (GUI.AM.DP) (Subfeature of 2.1.3)](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Spam-SMS-Detection/wiki/Test-Plan-Document#2131-display-guiamdp-subfeature-of-213)
+
+        * [2.1.3.2. Delete (GUI.AM.DT) (Subfeature of 2.1.3)](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Spam-SMS-Detection/wiki/Test-Plan-Document#2132-delete-guiamdt-subfeature-of-213)
+
+     * [2.1.4. Spam Box (SB)](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Spam-SMS-Detection/wiki/Test-Plan-Document#214-spam-box-sb)
+
 # 1. Introduction
 
 ## 1.1. Version Control
