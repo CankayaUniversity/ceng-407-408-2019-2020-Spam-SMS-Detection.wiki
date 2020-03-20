@@ -26,6 +26,56 @@
 
      * [2.1.4. Spam Box (SB)](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Spam-SMS-Detection/wiki/Test-Plan-Document#214-spam-box-sb)
 
+        * [2.1.4.1. Display (GUI.SB.DP) (Subfeature of 2.1.4)](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Spam-SMS-Detection/wiki/Test-Plan-Document#2141-display-guisbdp-subfeature-of-214)
+
+        * [2.1.4.2. Delete (GUI.SB.DT) (Subfeature of 2.1.4)](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Spam-SMS-Detection/wiki/Test-Plan-Document#2142-delete-guisbdt-subfeature-of-214)
+
+     * [2.1.5. Settings (SG)](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Spam-SMS-Detection/wiki/Test-Plan-Document#215-settings-sg)
+
+        * [2.1.5.1. User Information Button (GUI.SG.UIB)](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Spam-SMS-Detection/wiki/Test-Plan-Document#2151-user-information-button-guisguib)
+
+        * [2.1.5.2. Help Pop-up Window (GUI.SG.HPW)](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Spam-SMS-Detection/wiki/Test-Plan-Document#2152-help-pop-up-window-guisghpw)
+
+        * [2.1.5.3. Logout Button (GUI.SG.LB)](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Spam-SMS-Detection/wiki/Test-Plan-Document#2153-logout-button-guisglb)
+
+        * [2.1.5.4. Delete My Account Button (GUI.SG.DMAB)](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Spam-SMS-Detection/wiki/Test-Plan-Document#2154-delete-my-account-button-guisgdmab)
+
+     * [2.1.6. User Information (GUI.UI)](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Spam-SMS-Detection/wiki/Test-Plan-Document#216-user-information-guiui)
+
+* [3. Item Pass/Fail Criteria](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Spam-SMS-Detection/wiki/Test-Plan-Document#3-item-passfail-criteria)
+
+  * [Exit Criteria](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Spam-SMS-Detection/wiki/Test-Plan-Document#exit-criteria)
+
+* [4. Test Design Specification](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Spam-SMS-Detection/wiki/Test-Plan-Document#4-test-design-specification)
+
+  * [4.1. Graphical User Interface (GUI)](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Spam-SMS-Detection/wiki/Test-Plan-Document#41-graphical-user-interface-gui)
+
+     * [4.1.1. Test Cases](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Spam-SMS-Detection/wiki/Test-Plan-Document#411-test-cases)
+
+* [5. Detailed Test Cases](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Spam-SMS-Detection/wiki/Test-Plan-Document#5-detailed-test-cases)
+
+  * [5.1. GUI.SU](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Spam-SMS-Detection/wiki/Test-Plan-Document#51-guisu)
+
+  * [5.2. GUI.LG](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Spam-SMS-Detection/wiki/Test-Plan-Document#52-guilg)
+
+     * [5.3.1. GUI.AM.DP](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Spam-SMS-Detection/wiki/Test-Plan-Document#531-guiamdp)
+
+     * [5.3.2. GUI.AM.DT](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Spam-SMS-Detection/wiki/Test-Plan-Document#532-guiamdt)
+
+     * [5.4.1. GUI.SB.DP](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Spam-SMS-Detection/wiki/Test-Plan-Document#541-guisbdp)
+
+     * [5.4.2. GUI.SB.DT](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Spam-SMS-Detection/wiki/Test-Plan-Document#542-guisbdt)
+
+     * [5.5.1. GUI.SG.UIB](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Spam-SMS-Detection/wiki/Test-Plan-Document#551-guisguib)
+
+     * [5.5.2. GUI.SG.HPW](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Spam-SMS-Detection/wiki/Test-Plan-Document#552-guisghpw)
+
+     * [5.5.3. GUI.SG.LB](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Spam-SMS-Detection/wiki/Test-Plan-Document#553-guisglb)
+
+     * [5.5.4. GUI.SG.DMAB](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Spam-SMS-Detection/wiki/Test-Plan-Document#554-guisgdmab)
+
+  * [5.6. GUI.UI](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Spam-SMS-Detection/wiki/Test-Plan-Document#56-guiui)
+
 # 1. Introduction
 
 ## 1.1. Version Control
