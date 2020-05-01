@@ -15,10 +15,10 @@ Welcome to the ceng-407-408-2019-2020-Spam-SMS-Detection wiki!
 
 * [CENG407 Presentation](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Spam-SMS-Detection/blob/master/img/CENG-407%20Presentation.pptx)
 
-* [CENG407 Presentation](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Spam-SMS-Detection/blob/master/img/CENG-407%20Presentation.pptx)
+* [Literature Review](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Spam-SMS-Detection/wiki/Literature-Review)
 
-* [CENG407 Presentation](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Spam-SMS-Detection/blob/master/img/CENG-407%20Presentation.pptx)
+* [Software Design Description](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Spam-SMS-Detection/wiki/Software-Design-Description)
 
-* [CENG407 Presentation](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Spam-SMS-Detection/blob/master/img/CENG-407%20Presentation.pptx)
+* [Software Requirements Specification](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Spam-SMS-Detection/wiki/Software-Requirements-Specification)
 
-* [CENG407 Presentation](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Spam-SMS-Detection/blob/master/img/CENG-407%20Presentation.pptx)
+* [Test Plan Document](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Spam-SMS-Detection/wiki/Test-Plan-Document)
