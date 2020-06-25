@@ -15,6 +15,8 @@ Welcome to the Spam SMS Detection Mobile Application wiki!
 
 * [Project Poster](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Spam-SMS-Detection/blob/master/Project-Poster.pdf)
 
+* [CENG408 Presentation](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Spam-SMS-Detection/blob/master/img/CENG408%20Presentation.pptx)
+
 * [CENG408 Project Report](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Spam-SMS-Detection/blob/master/CENG408%20Project%20Report.pdf)
 
 * [Test Plan Document](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Spam-SMS-Detection/wiki/Test-Plan-Document)
